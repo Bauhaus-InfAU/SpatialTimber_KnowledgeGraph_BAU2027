@@ -111,7 +111,19 @@ GT={'pipeline':'Der Ablauf im Design Studio in sechs Schritten, vom Berliner Dac
 'daten':'Woher das Wissen stammt: Gebäudedaten, Trainingsdaten der Modelle, Kataloge und Vergleichsdatensätze.',
 'grenzen':'Was das Tool nicht kann oder nicht abdeckt. Für ehrliche Antworten im Gespräch.',
 'projekt':'Wer das Projekt gemacht hat, wie es gefördert wurde, was veröffentlicht ist und unter welchen Lizenzen.'}
-data=dict(nodes=nodes,groups=groups,RG=RG,RL=RL,pages=pages,gtext=GT,dpages=dpages)
+
+def _fm(f):
+  h=open(f).read().split('---',2)[1]; r={}
+  for k in ('zustaendig','bestaetigt','titel'):
+    m=re.search(r'^'+k+r':\s*(.*)$',h,re.M); r[k]=m.group(1).strip().strip('"').strip("'") if m else ''
+  return r
+rev=[]
+for f in sorted(glob.glob(os.path.join(ROOT,'seiten','*.md'))):
+  k=os.path.basename(f)[:-3]; m=_fm(f); rev.append(dict(id=k,i=-1,t=m['titel'],o=m['zustaendig'],ok=m['bestaetigt'],p='seiten/'+k+'.md'))
+for f in sorted(glob.glob(os.path.join(ROOT,'seiten','details','*','*.md'))):
+  tid=os.path.basename(os.path.dirname(f)); b=os.path.basename(f); m=_fm(f)
+  rev.append(dict(id=tid,i=int(b[:2])-1,t=m['titel'],o=m['zustaendig'],ok=m['bestaetigt'],p='seiten/details/'+tid+'/'+b))
+data=dict(nodes=nodes,groups=groups,RG=RG,RL=RL,pages=pages,gtext=GT,dpages=dpages,rev=rev)
 tpl=open(os.path.join(HERE,'morph_tpl.html')).read()
 out=tpl.replace('__DATA__',json.dumps(data,ensure_ascii=False)).replace('__LOGO__',logo)
 _FD=os.path.join(HERE,'fonts')+'/'

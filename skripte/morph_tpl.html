@@ -49,7 +49,17 @@ svg{position:absolute;left:0;top:0}
 #hint{position:absolute;left:0;right:0;bottom:40px;text-align:center;color:#6f6c63;font-size:16px}
 text{user-select:none}
 .hit{cursor:pointer}
+#rv{position:fixed;left:10px;top:10px;z-index:50;display:flex;gap:6px;align-items:center;font:600 13px "JetBrains Mono",monospace;color:#9a968c}
+#rv button{font:600 13px "JetBrains Mono",monospace;background:#1A1918;color:#F0EEE6;border:1px solid #444;border-radius:8px;padding:6px 10px;cursor:pointer}
+#rv button.on{background:#F0EEE6;color:#000}
+#rvl{position:fixed;left:10px;top:48px;bottom:10px;width:min(460px,calc(100vw - 20px));z-index:50;background:#1A1918;border:1px solid #444;border-radius:12px;overflow:auto;padding:14px 16px;display:none;font:14px Inter,sans-serif;color:#F0EEE6}
+#rvl.on{display:block}#rvl h3{margin:0 0 4px;font:600 15px "JetBrains Mono",monospace}#rvl .sum{color:#9a968c;margin-bottom:10px}
+#rvl .r{display:flex;gap:8px;align-items:baseline;padding:4px 6px;border-radius:6px;cursor:pointer}#rvl .r:hover{background:#2b2a28}
+#rvl .r.sub{padding-left:26px;font-size:13px;color:#c9c6bd}#rvl .st{width:16px;flex:none}#rvl .st.ok{color:#9DB97A}#rvl .st.no{color:#E8896A}
+#rvl .t{flex:1}#rvl a.gh{color:#86B3E3;font-size:12px;text-decoration:none;flex:none}
+body.messe #rv,body.messe #rvl{display:none!important}
 </style></head><body>
+<div id="rv">Prüfen:</div><div id="rvl"></div>
 <div id="stage">
  <div id="head"><h1>SpatialTimber</h1><div>Wissensgraph · Morph-Prototyp</div></div>
  <svg id="svg" width="1080" height="1920"></svg>
@@ -304,7 +314,7 @@ function topicHtml(n){const c=G[n.g[0]].color;return `<div class="grp" style="co
 function swapPage(fn,n){page.style.opacity=0;setTimeout(()=>{page.innerHTML=fn();stylePage();wire(n);fitPage();page.scrollTop=0;page.style.opacity=''},220)}
 function showDetail(id,i){const n=byId[id],c=G[n.g[0]].color;curDet={id,i};render(state,state,1);
   swapPage(()=>`<span class="crumb">← ${esc(n.t)}</span><div class="grp" style="color:${c}">${esc(G[n.g[0]].label)} · Unterseite ${i+1} / ${n.d.length}</div>`+D.dpages[id][i]+moreBlock(n,i),n)}
-function setFocus(id){curDet=null;
+function setFocus(id,then){curDet=null;
   const n=byId[id], c=G[n.g[0]].color, my=++seq;
   page.classList.remove('on');['back','close'].forEach(b=>document.getElementById(b).classList.remove('on'));
   document.getElementById('hint').style.opacity=0;
@@ -313,12 +323,44 @@ function setFocus(id){curDet=null;
     page.innerHTML=topicHtml(n); stylePage(); wire(n); fitPage();
     page.scrollTop=0;page.classList.add('on');
     ['back','close'].forEach(b=>document.getElementById(b).classList.add('on'));
+    if(then)then();
   });
 }
 D.groups.forEach(g=>{g.core.addEventListener('click',()=>setGroup(g.id));g.lab.style.cursor='pointer';g.lab.addEventListener('click',()=>setGroup(g.id));});
 root.addEventListener('click',()=>{if(state.mode)toOverview()});
 function toOverview(){curDet=null;++seq;page.classList.remove('on');['back','close'].forEach(b=>document.getElementById(b).classList.remove('on'));document.getElementById('hint').style.opacity=1;animateTo(overviewState())}
 document.getElementById('back').onclick=toOverview;document.getElementById('close').onclick=toOverview;
+
+// ---------- Prüfmodus: Seiten je zuständiger Person
+(function(){
+  if(/[?&]messe/.test(location.search)){document.body.classList.add('messe');return}
+  const R=D.rev||[], REPO='https://github.com/Bauhaus-InfAU/SpatialTimber_KnowledgeGraph_BAU2027/edit/main/';
+  const bar=document.getElementById('rv'), box=document.getElementById('rvl');
+  const people=[...new Set(R.map(r=>r.o).filter(Boolean))].sort();
+  let cur=null;
+  function open(r){const n=byId[r.id]; if(!n)return;
+    if(r.i<0){setFocus(r.id);return}
+    if(state.focus===r.id&&page.classList.contains('on'))showDetail(r.id,r.i); else setFocus(r.id,()=>showDetail(r.id,r.i));}
+  function list(p){
+    const mine=R.filter(r=>r.o===p), ok=mine.filter(r=>r.ok).length;
+    const tops=mine.filter(r=>r.i<0); const seen=new Set(tops.map(r=>r.id));
+    const orphans=[...new Set(mine.filter(r=>r.i>=0&&!seen.has(r.id)).map(r=>r.id))];
+    box.innerHTML='';
+    const h=document.createElement('h3');h.textContent=p;box.appendChild(h);
+    const s=document.createElement('div');s.className='sum';s.textContent=mine.length+' Seiten, '+ok+' bestätigt, '+(mine.length-ok)+' offen';box.appendChild(s);
+    function row(r,sub){const d=document.createElement('div');d.className='r'+(sub?' sub':'');
+      const st=document.createElement('span');st.className='st '+(r.ok?'ok':'no');st.textContent=r.ok?'✓':'○';st.title=r.ok||'noch nicht bestätigt';
+      const t=document.createElement('span');t.className='t';t.textContent=(sub?(r.i+1)+'. ':'')+(r.t||r.id);
+      const a=document.createElement('a');a.className='gh';a.href=REPO+r.p;a.target='_blank';a.rel='noopener';a.textContent='bearbeiten';a.addEventListener('click',e=>e.stopPropagation());
+      d.append(st,t,a);d.addEventListener('click',()=>open(r));box.appendChild(d)}
+    tops.forEach(tp=>{row(tp,false);mine.filter(r=>r.id===tp.id&&r.i>=0).sort((a,b)=>a.i-b.i).forEach(r=>row(r,true))});
+    orphans.forEach(id=>mine.filter(r=>r.id===id&&r.i>=0).sort((a,b)=>a.i-b.i).forEach(r=>row(r,true)));
+  }
+  people.forEach(p=>{const b=document.createElement('button');b.textContent=p;
+    b.addEventListener('click',()=>{if(cur===p){cur=null;box.classList.remove('on');b.classList.remove('on');return}
+      cur=p;bar.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));list(p);box.classList.add('on')});
+    bar.appendChild(b)});
+})();
 // ---------- fit stage to window
 function fit(){const s=Math.min(innerWidth/1080,innerHeight/1920),st=document.getElementById('stage');st.style.transform=`translate(${(innerWidth-1080*s)/2}px,${(innerHeight-1920*s)/2}px) scale(${s})`}
 addEventListener('resize',fit);fit();

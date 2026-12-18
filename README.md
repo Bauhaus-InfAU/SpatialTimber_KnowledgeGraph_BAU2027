@@ -9,6 +9,8 @@ Der Knowledge Graph für den Messestand auf der BAU 2027 in München. Das 1-Minu
 - Antippen eines Themas: Der Graph unten ordnet sich um das Thema, darüber erscheint die Seite.
 - Unterseiten erscheinen als Knoten unter dem Thema im unteren Graphen.
 - Über dem Thema stehen seine Gruppe und das Logo. Antippen führt zur Gruppe bzw. zurück zur Übersicht.
+- **Prüfmodus:** Oben links stehen Knöpfe mit den Namen der Zuständigen. Ein Klick zeigt die eigenen Seiten mit Status (○ offen, ✓ bestätigt), einen Sprung zur Seite und den Link "bearbeiten" in den GitHub-Editor. Der Status ist so aktuell wie die zuletzt gebaute HTML.
+- Für den Messebildschirm `kg_morph_prototyp.html?messe` öffnen, dann ist der Prüfmodus ausgeblendet.
 
 ## Aufbau
 
