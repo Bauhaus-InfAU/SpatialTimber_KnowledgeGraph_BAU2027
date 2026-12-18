@@ -1,6 +1,6 @@
 # SpatialTimber Knowledge Graph (BAU 2027)
 
-Der Knowledge Graph für den Messestand auf der BAU 2027 in München. Er ist kein Besucherleitsystem. Das 1-Minuten-Video erklärt das Projekt. Der Graph ist unser Werkzeug, um im Gespräch danach jede Frage mit Inhalt beantworten zu können. Er läuft auf einem 43"-Touchscreen im Hochformat (1080 × 1920 px). Die Inhalte sind auch die Grundlage für den Abschlussbericht.
+Der Knowledge Graph für den Messestand auf der BAU 2027 in München. Das 1-Minuten-Video erklärt das Projekt. Der Graph ist unser Werkzeug, um im Gespräch danach jede Frage mit Inhalt beantworten zu können. Er läuft auf einem 43"-Touchscreen im Hochformat (1080 × 1920 px). Die Inhalte sind auch die Grundlage für den Abschlussbericht.
 
 ## Schnell anschauen
 
