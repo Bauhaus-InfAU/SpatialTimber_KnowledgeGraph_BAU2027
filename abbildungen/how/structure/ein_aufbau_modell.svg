@@ -1,0 +1,122 @@
+<svg role="img" aria-label="Ausschnittmodell: BSP-Wände und -Decken 150 mm, Auflager, vertikale Flächenlast; was im Training fest war" viewBox="0 0 480 404" style="background-color:rgb(28, 27, 25);background-image:linear-gradient(rgba(236, 233, 225, 0.14) 1px, rgba(0, 0, 0, 0) 1px), linear-gradient(90deg, rgba(236, 233, 225, 0.14) 1px, rgba(0, 0, 0, 0) 1px), linear-gradient(rgba(236, 233, 225, 0.07) 1px, rgba(0, 0, 0, 0) 1px), linear-gradient(90deg, rgba(236, 233, 225, 0.07) 1px, rgba(0, 0, 0, 0) 1px);background-size:16.6667% 19.802%, 16.6667% 19.802%, 4.16667% 4.9505%, 4.16667% 4.9505%;background-position:0% 0%, 0% 0%, 0% 0%, 0% 0%" xmlns="http://www.w3.org/2000/svg" data-w="480" data-h="404">
+<defs><marker id="ar" viewBox="0 0 6 6" refX="3" refY="5.5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L3 6 L6 0 z" fill="rgb(224, 137, 107)"/></marker></defs>
+<text x="14" y="18" style="font-family:Inter, sans-serif;font-size:10px;fill:rgb(194, 192, 182)">Ausschnitt aus dem FE-Modell der Trainingsdaten (Schema)</text>
+<line x1="112.0" y1="196.0" x2="21.1" y2="248.5" stroke="rgb(194, 192, 182)" stroke-width="0.4" stroke-opacity="0.45"/>
+<line x1="125.0" y1="203.5" x2="34.1" y2="256.0" stroke="rgb(194, 192, 182)" stroke-width="0.4" stroke-opacity="0.45"/>
+<line x1="138.0" y1="211.0" x2="47.0" y2="263.5" stroke="rgb(194, 192, 182)" stroke-width="0.4" stroke-opacity="0.45"/>
+<line x1="151.0" y1="218.5" x2="60.0" y2="271.0" stroke="rgb(194, 192, 182)" stroke-width="0.4" stroke-opacity="0.45"/>
+<line x1="164.0" y1="226.0" x2="73.0" y2="278.5" stroke="rgb(194, 192, 182)" stroke-width="0.4" stroke-opacity="0.45"/>
+<line x1="177.0" y1="233.5" x2="86.0" y2="286.0" stroke="rgb(194, 192, 182)" stroke-width="0.4" stroke-opacity="0.45"/>
+<line x1="189.9" y1="241.0" x2="99.0" y2="293.5" stroke="rgb(194, 192, 182)" stroke-width="0.4" stroke-opacity="0.45"/>
+<line x1="202.9" y1="248.5" x2="112.0" y2="301.0" stroke="rgb(194, 192, 182)" stroke-width="0.4" stroke-opacity="0.45"/>
+<line x1="215.9" y1="256.0" x2="125.0" y2="308.5" stroke="rgb(194, 192, 182)" stroke-width="0.4" stroke-opacity="0.45"/>
+<line x1="228.9" y1="263.5" x2="138.0" y2="316.0" stroke="rgb(194, 192, 182)" stroke-width="0.4" stroke-opacity="0.45"/>
+<line x1="241.9" y1="271.0" x2="151.0" y2="323.5" stroke="rgb(194, 192, 182)" stroke-width="0.4" stroke-opacity="0.45"/>
+<line x1="112.0" y1="196.0" x2="241.9" y2="271.0" stroke="rgb(194, 192, 182)" stroke-width="0.4" stroke-opacity="0.45"/>
+<line x1="99.0" y1="203.5" x2="228.9" y2="278.5" stroke="rgb(194, 192, 182)" stroke-width="0.4" stroke-opacity="0.45"/>
+<line x1="86.0" y1="211.0" x2="215.9" y2="286.0" stroke="rgb(194, 192, 182)" stroke-width="0.4" stroke-opacity="0.45"/>
+<line x1="73.0" y1="218.5" x2="202.9" y2="293.5" stroke="rgb(194, 192, 182)" stroke-width="0.4" stroke-opacity="0.45"/>
+<line x1="60.0" y1="226.0" x2="189.9" y2="301.0" stroke="rgb(194, 192, 182)" stroke-width="0.4" stroke-opacity="0.45"/>
+<line x1="47.0" y1="233.5" x2="177.0" y2="308.5" stroke="rgb(194, 192, 182)" stroke-width="0.4" stroke-opacity="0.45"/>
+<line x1="34.1" y1="241.0" x2="164.0" y2="316.0" stroke="rgb(194, 192, 182)" stroke-width="0.4" stroke-opacity="0.45"/>
+<line x1="21.1" y1="248.5" x2="151.0" y2="323.5" stroke="rgb(194, 192, 182)" stroke-width="0.4" stroke-opacity="0.45"/>
+<polygon points="112.0,134.6 241.9,209.6 236.9,212.4 107.0,137.4" fill="rgb(240, 214, 198)" stroke="rgb(28, 27, 25)" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="107.0,198.9 236.9,273.9 236.9,212.4 107.0,137.4" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="241.9,271.0 236.9,273.9 236.9,212.4 241.9,209.6" fill="rgb(186, 118, 92)" stroke="rgb(28, 27, 25)" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="112.0,134.6 117.0,137.4 26.1,189.9 21.1,187.1" fill="rgb(240, 214, 198)" stroke="rgb(28, 27, 25)" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="21.1,248.5 26.1,251.4 26.1,189.9 21.1,187.1" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="117.0,198.9 26.1,251.4 26.1,189.9 117.0,137.4" fill="rgb(186, 118, 92)" stroke="rgb(28, 27, 25)" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="185.0,182.4 189.9,185.3 104.0,234.9 99.0,232.1" fill="rgb(240, 214, 198)" stroke="rgb(28, 27, 25)" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="99.0,293.5 104.0,296.4 104.0,234.9 99.0,232.1" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="189.9,246.8 104.0,296.4 104.0,234.9 189.9,185.3" fill="rgb(186, 118, 92)" stroke="rgb(28, 27, 25)" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="112.0,128.8 241.9,203.8 151.0,256.3 21.1,181.3" fill="rgb(240, 214, 198)" stroke="rgb(28, 27, 25)" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="21.1,187.1 151.0,262.1 151.0,256.3 21.1,181.3" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="241.9,209.6 151.0,262.1 151.0,256.3 241.9,203.8" fill="rgb(186, 118, 92)" stroke="rgb(28, 27, 25)" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="112.0,67.4 241.9,142.4 236.9,145.2 107.0,70.2" fill="rgb(240, 214, 198)" stroke="rgb(28, 27, 25)" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="107.0,131.7 236.9,206.7 236.9,145.2 107.0,70.2" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="241.9,203.8 236.9,206.7 236.9,145.2 241.9,142.4" fill="rgb(186, 118, 92)" stroke="rgb(28, 27, 25)" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="112.0,67.4 117.0,70.2 26.1,122.7 21.1,119.9" fill="rgb(240, 214, 198)" stroke="rgb(28, 27, 25)" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="21.1,181.3 26.1,184.2 26.1,122.7 21.1,119.9" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="117.0,131.7 26.1,184.2 26.1,122.7 117.0,70.2" fill="rgb(186, 118, 92)" stroke="rgb(28, 27, 25)" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="185.0,115.2 189.9,118.1 104.0,167.7 99.0,164.9" fill="rgb(240, 214, 198)" stroke="rgb(28, 27, 25)" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="99.0,226.3 104.0,229.2 104.0,167.7 99.0,164.9" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="189.9,179.6 104.0,229.2 104.0,167.7 189.9,118.1" fill="rgb(186, 118, 92)" stroke="rgb(28, 27, 25)" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="112.0,61.6 241.9,136.6 151.0,189.1 21.1,114.1" fill="rgb(240, 214, 198)" stroke="rgb(28, 27, 25)" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="21.1,119.9 151.0,194.9 151.0,189.1 21.1,114.1" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.8" stroke-linejoin="round" />
+<polygon points="241.9,142.4 151.0,194.9 151.0,189.1 241.9,136.6" fill="rgb(186, 118, 92)" stroke="rgb(28, 27, 25)" stroke-width="0.8" stroke-linejoin="round" />
+<line x1="109.9" y1="54.4" x2="109.9" y2="74.7" stroke="rgb(224, 137, 107)" stroke-width="1.4" marker-end="url(#ar)"/>
+<line x1="81.9" y1="70.6" x2="81.9" y2="90.9" stroke="rgb(224, 137, 107)" stroke-width="1.4" marker-end="url(#ar)"/>
+<line x1="53.8" y1="86.8" x2="53.8" y2="107.1" stroke="rgb(224, 137, 107)" stroke-width="1.4" marker-end="url(#ar)"/>
+<line x1="134.9" y1="68.8" x2="134.9" y2="89.1" stroke="rgb(224, 137, 107)" stroke-width="1.4" marker-end="url(#ar)"/>
+<line x1="106.8" y1="85.0" x2="106.8" y2="105.3" stroke="rgb(224, 137, 107)" stroke-width="1.4" marker-end="url(#ar)"/>
+<line x1="78.7" y1="101.2" x2="78.7" y2="121.5" stroke="rgb(224, 137, 107)" stroke-width="1.4" marker-end="url(#ar)"/>
+<line x1="159.8" y1="83.2" x2="159.8" y2="103.5" stroke="rgb(224, 137, 107)" stroke-width="1.4" marker-end="url(#ar)"/>
+<line x1="131.7" y1="99.4" x2="131.7" y2="119.7" stroke="rgb(224, 137, 107)" stroke-width="1.4" marker-end="url(#ar)"/>
+<line x1="103.7" y1="115.6" x2="103.7" y2="135.9" stroke="rgb(224, 137, 107)" stroke-width="1.4" marker-end="url(#ar)"/>
+<line x1="184.7" y1="97.6" x2="184.7" y2="117.9" stroke="rgb(224, 137, 107)" stroke-width="1.4" marker-end="url(#ar)"/>
+<line x1="156.7" y1="113.8" x2="156.7" y2="134.1" stroke="rgb(224, 137, 107)" stroke-width="1.4" marker-end="url(#ar)"/>
+<line x1="128.6" y1="130.0" x2="128.6" y2="150.3" stroke="rgb(224, 137, 107)" stroke-width="1.4" marker-end="url(#ar)"/>
+<line x1="209.7" y1="112.0" x2="209.7" y2="132.3" stroke="rgb(224, 137, 107)" stroke-width="1.4" marker-end="url(#ar)"/>
+<line x1="181.6" y1="128.2" x2="181.6" y2="148.5" stroke="rgb(224, 137, 107)" stroke-width="1.4" marker-end="url(#ar)"/>
+<line x1="153.6" y1="144.4" x2="153.6" y2="164.7" stroke="rgb(224, 137, 107)" stroke-width="1.4" marker-end="url(#ar)"/>
+<polygon points="112.0,36.4 241.9,111.4 151.0,163.9 21.1,88.9" fill="rgb(224, 137, 107)" fill-opacity="0.12" stroke="rgb(224, 137, 107)" stroke-width="1" stroke-dasharray="3 2"/>
+<path d="M215.9 256.0 l-5 8 h10 z" fill="rgb(224, 137, 107)" stroke="rgb(28, 27, 25)" stroke-width="0.8"/>
+<path d="M47.0 233.5 l-5 8 h10 z" fill="rgb(224, 137, 107)" stroke="rgb(28, 27, 25)" stroke-width="0.8"/>
+<polyline points="178.9,90.8 284,49 289,49" fill="none" stroke="rgb(194, 192, 182)" stroke-width="0.6"/><circle cx="178.9" cy="90.8" r="1.6" fill="rgb(236, 233, 225)"/>
+<text x="292" y="52" style="font-family:Inter, sans-serif;font-size:10px;font-weight:600;fill:rgb(236, 233, 225)">Flächenlast, nur vertikal</text>
+<text x="292" y="64" style="font-family:Inter, sans-serif;font-size:9px;fill:rgb(194, 192, 182)">1,35 G + 1,5 Q</text>
+<text x="292" y="76" style="font-family:Inter, sans-serif;font-size:9px;fill:rgb(194, 192, 182)">kN/m² nicht dokumentiert</text>
+<polyline points="196.4,210.9 284,109 289,109" fill="none" stroke="rgb(194, 192, 182)" stroke-width="0.6"/><circle cx="196.4" cy="210.9" r="1.6" fill="rgb(236, 233, 225)"/>
+<text x="292" y="112" style="font-family:Inter, sans-serif;font-size:10px;font-weight:600;fill:rgb(236, 233, 225)">Decken BSP 150 mm</text>
+<text x="292" y="124" style="font-family:Inter, sans-serif;font-size:9px;fill:rgb(194, 192, 182)">durchgehend, ohne Öffnungen</text>
+<polyline points="122.2,248.9 284,163 289,163" fill="none" stroke="rgb(194, 192, 182)" stroke-width="0.6"/><circle cx="122.2" cy="248.9" r="1.6" fill="rgb(236, 233, 225)"/>
+<text x="292" y="166" style="font-family:Inter, sans-serif;font-size:10px;font-weight:600;fill:rgb(236, 233, 225)">Wände BSP 150 mm</text>
+<text x="292" y="178" style="font-family:Inter, sans-serif;font-size:9px;fill:rgb(194, 192, 182)">auf dem Raster, rechtwinklig</text>
+<polyline points="215.9,261.0 284,217 289,217" fill="none" stroke="rgb(194, 192, 182)" stroke-width="0.6"/><circle cx="215.9" cy="261.0" r="1.6" fill="rgb(236, 233, 225)"/>
+<text x="292" y="220" style="font-family:Inter, sans-serif;font-size:10px;font-weight:600;fill:rgb(236, 233, 225)">Auflager</text>
+<text x="292" y="232" style="font-family:Inter, sans-serif;font-size:9px;fill:rgb(194, 192, 182)">Punkte an der Langseite</text>
+<polyline points="118.5,304.8 284,271 289,271" fill="none" stroke="rgb(194, 192, 182)" stroke-width="0.6"/><circle cx="118.5" cy="304.8" r="1.6" fill="rgb(236, 233, 225)"/>
+<text x="292" y="274" style="font-family:Inter, sans-serif;font-size:10px;font-weight:600;fill:rgb(236, 233, 225)">Raster 0,625 m</text>
+<text x="292" y="286" style="font-family:Inter, sans-serif;font-size:9px;fill:rgb(194, 192, 182)">Wand ja oder nein je Kante</text>
+<text x="292" y="328" style="font-family:Inter, sans-serif;font-size:10px;font-weight:600;fill:rgb(236, 233, 225)">nicht enthalten</text>
+<text x="292" y="340" style="font-family:Inter, sans-serif;font-size:9px;fill:rgb(194, 192, 182)">Wind, Erdbeben, Punktlasten,</text><text x="292" y="352" style="font-family:Inter, sans-serif;font-size:9px;fill:rgb(194, 192, 182)">Öffnungen, andere Dicken</text>
+<text x="16" y="336" style="font-family:Inter, sans-serif;font-size:10px;font-weight:600;fill:rgb(236, 233, 225)">Querschnitt BSP 150 mm, 5 Lagen</text>
+<rect x="16" y="344" width="110" height="7" fill="rgb(240, 214, 198)" stroke="rgb(28, 27, 25)" stroke-width="0.6"/>
+<line x1="19" y1="347.5" x2="123" y2="347.5" stroke="rgb(186, 118, 92)" stroke-width="0.6"/>
+<rect x="16.0" y="351" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="23.0" y="351" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="30.0" y="351" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="37.0" y="351" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="44.0" y="351" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="51.0" y="351" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="58.0" y="351" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="65.0" y="351" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="72.0" y="351" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="79.0" y="351" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="86.0" y="351" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="93.0" y="351" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="100.0" y="351" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="107.0" y="351" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="114.0" y="351" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="16" y="358" width="110" height="7" fill="rgb(240, 214, 198)" stroke="rgb(28, 27, 25)" stroke-width="0.6"/>
+<line x1="19" y1="361.5" x2="123" y2="361.5" stroke="rgb(186, 118, 92)" stroke-width="0.6"/>
+<rect x="16.0" y="365" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="23.0" y="365" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="30.0" y="365" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="37.0" y="365" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="44.0" y="365" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="51.0" y="365" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="58.0" y="365" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="65.0" y="365" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="72.0" y="365" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="79.0" y="365" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="86.0" y="365" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="93.0" y="365" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="100.0" y="365" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="107.0" y="365" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="114.0" y="365" width="7" height="7" fill="rgb(214, 160, 136)" stroke="rgb(28, 27, 25)" stroke-width="0.5"/>
+<rect x="16" y="372" width="110" height="7" fill="rgb(240, 214, 198)" stroke="rgb(28, 27, 25)" stroke-width="0.6"/>
+<line x1="19" y1="375.5" x2="123" y2="375.5" stroke="rgb(186, 118, 92)" stroke-width="0.6"/>
+<line x1="132" y1="344" x2="132" y2="379" stroke="rgb(194, 192, 182)" stroke-width="0.7"/><text x="136" y="364.5" style="font-family:Inter, sans-serif;font-size:9px;fill:rgb(194, 192, 182)">150 mm</text>
+<text x="16" y="392" style="font-family:Inter, sans-serif;font-size:9px;fill:rgb(194, 192, 182)">Lagen kreuzweise, im Modell als Schale</text>
+</svg>

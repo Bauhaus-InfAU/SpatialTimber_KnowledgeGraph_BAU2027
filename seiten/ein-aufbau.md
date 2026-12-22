@@ -20,7 +20,7 @@ quellen:
 
 Ein Surrogate kann nur die Dinge als Eingabe nehmen, die in seinen Trainingsdaten variiert wurden. Die [[fe-trainingslayouts|FE-Trainingslayouts]] variierten Grundriss, Wände und Auflager, nicht aber Material, Dicke und Last. Diese sind im [[structure-surrogate|Structure Surrogate]] deshalb fest eingebaut: Brettsperrholz 150 mm, ein vertikaler Lastfall, kein Wind. Für einen anderen Aufbau müsste man neue FE-Daten rechnen und neu trainieren. Auch das [[material|Material]] ist deshalb nur Wandlänge mal fester Dicke.
 
-![Quelle: Hub, Structure Check, "How it works"](../abbildungen/how/structure/02.png)
+![Schema: Ausschnittmodell mit den festen Parametern](../abbildungen/how/structure/ein_aufbau_modell.png)
 
 ## Was fest ist
 
