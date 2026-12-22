@@ -20,7 +20,6 @@ quellen:
 
 Das Tool ist aus mehreren Teilen zusammengesetzt, die unterschiedliche Personen der beiden Partner gebaut haben, siehe [[partner-foerderung|Partner und Förderung]]. Diese Seite ordnet die Teile den Beteiligten zu, damit man im Gespräch weiß, wer zu welchem Teil Auskunft geben kann. Die Methoden sind in [[papers|Papers]] beschrieben. Die Freigaben einzelner Autoren stehen unter [[lizenzen|Lizenzen]].
 
-> **Abbildung (eine):** Pipeline mit Namen an den Schritten.
 
 ## Zuordnung laut Repos
 
@@ -35,8 +34,6 @@ Das Tool ist aus mehreren Teilen zusammengesetzt, die unterschiedliche Personen 
 ## Leitung
 
 - Projektkoordination: Patrick Schäferling. Koordination des Repos (Hub): Martin Bielik.
-- Betreuung: Prof. Matthias Beckh (TU Dresden), Prof. Reinhard König (Weimar). Sie gelten als Betreuung, nicht als Autoren.
+- Projektleitung: Prof. Matthias Beckh (TU Dresden), Prof. Reinhard König (Weimar).
+- Projektbetreuung: Felix Lauffer, Lukas Schäfer (ZukunftBau)
 
-## Offen
-
-- In den Apps stehen Namen nur im About-Panel. Alle Genannten haben laut Repo zugestimmt.
