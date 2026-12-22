@@ -287,8 +287,8 @@ function gridFill(sv){const fig=sv.parentElement,cs=getComputedStyle(sv);fig.sty
 function fitPage(){const sv=page.querySelector('figure.abb svg.abbsvg');
   if(sv){const tw=+sv.dataset.tw,ar=sv.height.baseVal.value/sv.width.baseVal.value;let w=tw;
     const set=x=>{sv.setAttribute('width',x);sv.setAttribute('height',Math.round(x*ar))};set(w);
-    let over=page.scrollHeight-page.clientHeight;if(over>0){w=Math.max(468,w-over/ar-2);set(w)}normText(sv);gridFill(sv);return}
-  const img=page.querySelector('figure.abb img');if(!img)return;const go=()=>{img.style.maxHeight='none';img.style.maxWidth='100%';const ar=img.naturalHeight/img.naturalWidth;let w=Math.min(936,Math.max(702,0));img.style.width=w+'px';const over=page.scrollHeight-page.clientHeight;if(over>0){w=Math.max(468,w-over/ar-2);img.style.width=w+'px'}};img.complete?go():img.onload=go}
+    normText(sv);gridFill(sv);return}
+  const img=page.querySelector('figure.abb img');if(!img)return;const go=()=>{img.style.maxHeight='none';img.style.maxWidth='100%';const ar=img.naturalHeight/img.naturalWidth;let w=Math.min(936,Math.max(702,0));img.style.width=w+'px'};img.complete?go():img.onload=go}
 function stylePage(){const h=page.querySelector('h1');let e=h&&h.nextElementSibling;while(e&&e.tagName!=='P'&&!e.matches('figure'))e=e.nextElementSibling;if(e&&e.tagName==='P')e.classList.add('lead');
   page.querySelectorAll('h2').forEach(h2=>{if(h2.closest('.more'))return;const w=document.createElement('div');w.className='sect';h2.before(w);let x=h2;while(x&&!(x!==h2&&x.tagName==='H2')&&!(x.classList&&x.classList.contains('more'))){const nx=x.nextElementSibling;w.appendChild(x);x=nx}});
   page.querySelectorAll('table').forEach(t=>{const rows=[...t.querySelectorAll('tbody tr')];if(!rows.length||rows.length>3||rows.some(r=>r.children.length!==2))return;
