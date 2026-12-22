@@ -20,7 +20,7 @@ quellen:
 
 # Gradientensuche
 
-Ausprobieren, welche Wand das Tragwerk verbessert oder entbehrlich ist, kostet bei hunderten Kandidaten hunderte Rechnungen. Weil der [[structure-surrogate|Structure Surrogate]] ein neuronales Netz ist, geht es schneller: Ein einziger Rückwärtsdurchlauf zeigt für jedes Pixel, wie stark es die Überlast verändert. Daraus lassen sich alle Kandidaten auf einmal vorsortieren, die besten werden exakt nachgerechnet. Der Structure Check schlägt so Wände vor, das [[design-studio|Design Studio]] findet nicht tragende Innenwände. Weniger tragende Wände heißt weniger [[material|Material]].
+Ausprobieren, welche Wand das Tragwerk verbessert oder entbehrlich ist, kostet mit herkömmlicher FEM bei hunderten Kandidaten hunderte Rechnungen. Weil der [[structure-surrogate|Structure Surrogate]] ein neuronales Netz ist, geht es damit effizienter. Ein einziger Rückwärtsdurchlauf zeigt für jedes Wand-Pixel, wie stark es die Ausnutzung verändert. Daraus lassen sich alle potenziellen Wände zur Optimierung des Tragwerks in einem Schritt identifizieren. Nur sie können per Forward Pass "exakt" nachgerechnet werden. Das [[design-studio|Design Studio]] findet so beispielsweise nichttragende Innenwände. Auch die Auswahl der Pool-Grundrisse erfolgt nach dieser Logik: je Grundriss werden die Pixel addiert, an denen Wände positioniert sind. So können die Grundrisse anhand ihrer strukturellen Leistungsfähigkeit ausgewählt werden.
 
 ![Quelle: Hub, Structure Check, "How it works"](../abbildungen/how/structure/18.png)
 
