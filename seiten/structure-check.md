@@ -42,7 +42,6 @@ Wer Wände setzt, will sofort sehen, was das für das Tragwerk bedeutet, und am 
 | Kennwert | Wert |
 |---|---|
 | Beispiel 40 × 13,75 m, 3 Geschosse, 2 Kerne, 18 Auflager | p99 277 % → 104 % mit 4 Wänden (gerechnet mit Fassadenwänden) |
-| Startzustand seit 15.12.2026 | ohne Fassadenwände, mit einigen Innenwänden; Gebäude steht auf Kernen und Wänden, Auflager bleiben am Umriss |
 
 ## Grenzen
 
