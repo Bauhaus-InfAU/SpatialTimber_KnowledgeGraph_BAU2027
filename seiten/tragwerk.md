@@ -1,6 +1,6 @@
 ---
 zustaendig: Martin
-bestaetigt: ""
+bestaetigt: "Patrick, 22.12.2026""
 titel: Tragwerk
 gruppe: pipeline
 gruppen: [pipeline]
@@ -23,7 +23,7 @@ quellen:
 
 # Tragwerk
 
-Im Holzbau trägt jede Wand, die stehen bleibt, Kosten und Material. Gleichzeitig muss das Gebäude halten. Welche Innenwände wirklich tragen müssen, ließe sich mit FE-Rechnungen nur langsam herausfinden. Der [[structure-surrogate|Structure Surrogate]] schätzt das Tragverhalten in Millisekunden, und die [[gradientensuche|Gradientensuche]] entfernt Schritt für Schritt Innenwandstücke, solange kein Element über die Grenze steigt. Wohnungsgrenzen und Fassade tragen immer. Was entfällt, bleibt als leichte Trennwand im Plan und spart [[material|Material]].
+Welche Innenwände wirklich tragen müssen, ließe sich mit FE-Rechnungen nur langsam optimieren. Der [[structure-surrogate|Structure Surrogate]] schätzt das Tragverhalten in Millisekunden, und die [[gradientensuche|Gradientensuche]] entfernt Schritt für Schritt Innenwandstücke und ersetzt sie durch [[material|materialsparende]] nichttragende Wände, solange kein Element über die Ausnutzungsgrenze steigt. Wohnungstrennwände und Fassade sind immer tragend.
 
 ![Quelle: Hub, Design Studio, "How it works"](../abbildungen/how/studio/13.png)
 
