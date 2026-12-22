@@ -1,6 +1,6 @@
 ---
 zustaendig: Patrick
-bestaetigt: ""
+bestaetigt: "Patrick, 22.12.2026"
 titel: Partner und Förderung
 gruppe: projekt
 gruppen: [projekt]
@@ -26,7 +26,7 @@ Wer steckt hinter dem Projekt, und wer hat es bezahlt? SpatialTimber ist ein Zuk
 |---|---|
 | Titel | Optimized Floorplan Solutions for Sustainable Timber Structures in Urban Densification |
 | Programm | Zukunft Bau (BBSR im Auftrag des BMWSB) |
-| Förderkennzeichen | im Repo 10.08.18.7-24.50 (dort "Aktenzeichen"); in Projektnotizen F20-23-1-127 (nicht belegt) |
+| Förderkennzeichen | 10.08.18.7-24.50 |
 | Partner | TU Dresden, Lehrstuhl Tragwerksplanung (Leitung); Bauhaus-Universität Weimar (InfAU) |
 | Praxispartner | GWG München, Wohnungsbaugesellschaft |
 | Laufzeit | Oktober 2024 bis Januar 2027 |
@@ -37,7 +37,3 @@ Wer steckt hinter dem Projekt, und wer hat es bezahlt? SpatialTimber ist ein Zuk
 
 - Förderhinweis nur im festen deutschen Wortlaut.
 - Das Zukunft-Bau-Logo nur zusammen mit den Logos der Geldgeber, unverändert. Die Logos sind nicht frei nutzbar.
-
-## Offen
-
-- Zwei Förderkennzeichen im Umlauf. Vor dem Druck klären.

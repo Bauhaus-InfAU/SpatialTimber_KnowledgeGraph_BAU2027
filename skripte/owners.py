@@ -16,5 +16,5 @@ O={
 # Grenzen
 'kein-nachweis':(P,0),'ein-aufbau':(P,0),'groesse-form':(P,0),'nur-berlin':(M,0),'ohne-architekt':(L,0),'modell-nicht-gueltig':(I,0),
 # Projekt
-'partner-foerderung':(P,0),'personen':(P,0),'papers':(P,0),'lizenzen':(M,0),'verfuegbarkeit':(M,0),
+'partner-foerderung':(P,0),'personen':(P,0),'papers':(M,1),'lizenzen':(M,0),'verfuegbarkeit':(M,0),
 }

@@ -1,6 +1,6 @@
 ---
 zustaendig: Martin
-bestaetigt: "Patrick, 22.12.2026""
+bestaetigt: "Patrick, 22.12.2026"
 titel: Tragwerk
 gruppe: pipeline
 gruppen: [pipeline]

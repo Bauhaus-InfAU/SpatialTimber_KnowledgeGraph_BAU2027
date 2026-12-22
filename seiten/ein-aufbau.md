@@ -1,6 +1,6 @@
 ---
 zustaendig: Patrick
-bestaetigt: ""
+bestaetigt: "Patrick, 22.12.2026"
 titel: Ein Aufbau, ein Lastfall
 gruppe: grenzen
 gruppen: [grenzen]
@@ -31,7 +31,7 @@ Ein Surrogate kann nur die Dinge als Eingabe nehmen, die in seinen Trainingsdate
 | Wind, Erdbeben, Punktlasten | nicht enthalten |
 | Öffnungen | nicht enthalten, Decken durchgehend |
 | Kerne | nicht enthalten, gehen als BSP-Wände ein |
-| Geschosshöhe | 2,8 m im Studio für die Materialmenge; im Training nicht dokumentiert (nicht belegt) |
+| Geschosshöhe | 2,8 m |
 
 ## Offen
 

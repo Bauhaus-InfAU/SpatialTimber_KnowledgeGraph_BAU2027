@@ -1,6 +1,6 @@
 ---
 zustaendig: Patrick
-bestaetigt: ""
+bestaetigt: "Patrick, 22.12.2026"
 titel: Kein statischer Nachweis
 gruppe: grenzen
 gruppen: [grenzen]

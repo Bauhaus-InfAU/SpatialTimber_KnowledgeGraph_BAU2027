@@ -4,24 +4,23 @@ Jede Seite trägt im Kopf `zustaendig:` und `bestaetigt: ""`. Wer seine Seite ge
 
 Regel von Patrick (17.12.2026): Surrogate Patrick, Pipeline Martin, Layout Generator und Möblierung Iuliia, Grundriss-KI Luyang. Mit * markiert: von Claude zugeordnet, bitte bestätigen oder umverteilen.
 
-## Patrick (12 Themen, 43 Unterseiten)
+## Patrick (11 Themen, 37 Unterseiten)
 
 | Thema | Gruppe | Unterseiten | Geschrieben | Bestätigt |
 |---|---|---|---|---|
-| Structure Check | Werkzeuge | 4 | 4 von 4 | |
-| Structure Surrogate | KI und Modelle | 9 | 9 von 9 | |
-| Gradientensuche * | KI und Modelle | 5 | 5 von 5 | |
-| Ausnutzung p99 | Kennwerte | 3 | 3 von 3 | |
-| Material (BSP m³) * | Kennwerte | 2 | 2 von 2 | |
-| FE-Trainingslayouts | Daten | 4 | 4 von 4 | |
-| Kein statischer Nachweis * | Grenzen | 3 | 3 von 3 | |
-| Ein Aufbau, ein Lastfall * | Grenzen | 2 | 2 von 2 | |
-| Größe und Form * | Grenzen | 2 | 2 von 2 | |
-| Partner und Förderung * | Projekt | 3 | 3 von 3 | |
-| Personen * | Projekt | 3 | 3 von 3 | |
-| Papers * | Projekt | 3 | 3 von 3 | |
+| Structure Check | Werkzeuge | 4 | 4 von 4 | Patrick, 22.12.2026 |
+| Structure Surrogate | KI und Modelle | 9 | 9 von 9 | Patrick, 22.12.2026 |
+| Gradientensuche * | KI und Modelle | 5 | 5 von 5 | Patrick, 22.12.2026 |
+| Ausnutzung p99 | Kennwerte | 3 | 3 von 3 | Patrick, 22.12.2026 |
+| Material (BSP m³) * | Kennwerte | 2 | 2 von 2 | Patrick, 22.12.2026 |
+| FE-Trainingslayouts | Daten | 4 | 4 von 4 | Patrick, 22.12.2026 |
+| Kein statischer Nachweis * | Grenzen | 3 | 3 von 3 | Patrick, 22.12.2026 |
+| Ein Aufbau, ein Lastfall * | Grenzen | 2 | 2 von 2 | Patrick, 22.12.2026 |
+| Größe und Form * | Grenzen | 2 | 2 von 2 | Patrick, 22.12.2026 |
+| Partner und Förderung * | Projekt | 3 | 3 von 3 | Patrick, 22.12.2026 |
+| Personen * | Projekt | 0 | 0 von 0 | Patrick, 22.12.2026 |
 
-## Martin (17 Themen, 58 Unterseiten)
+## Martin (18 Themen, 61 Unterseiten)
 
 | Thema | Gruppe | Unterseiten | Geschrieben | Bestätigt |
 |---|---|---|---|---|
@@ -42,6 +41,8 @@ Regel von Patrick (17.12.2026): Surrogate Patrick, Pipeline Martin, Layout Gener
 | Nur Berlin * | Grenzen | 2 | 2 von 2 | |
 | Lizenzen * | Projekt | 3 | 3 von 3 | |
 | Verfügbarkeit * | Projekt | 3 | 3 von 3 | |
+| Papers | Projekt | 3 | 3 von 3 | |
+
 
 ## Iuliia (9 Themen, 39 Unterseiten)
 
