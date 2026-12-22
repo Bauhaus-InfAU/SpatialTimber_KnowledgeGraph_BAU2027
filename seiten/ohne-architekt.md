@@ -40,7 +40,3 @@ Tausende Grundrisse einzeln von Architekten prüfen zu lassen, ist im Projekt ni
 ## Ausnahme
 
 9 Grundrisse kamen über Studio-Jobs ins Archiv. Eine Person hat sie im Studio bestätigt.
-
-## Antwort für das Gespräch
-
-"Jeder Grundriss besteht die Regeln. Welcher davon gut ist, entscheidet weiterhin der Architekt."

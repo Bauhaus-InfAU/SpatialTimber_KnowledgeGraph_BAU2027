@@ -23,7 +23,7 @@ quellen:
 
 Ein Ziel des Projekts ist, mit weniger Holz zu bauen. Dafür muss sichtbar werden, was eine schlankere Tragstruktur bringt. Der Kennwert rechnet die tragende Wandlänge in Kubikmeter Brettsperrholz um. Jede Wand, die laut [[structure-surrogate|Structure Surrogate]] nicht tragen muss und die [[gradientensuche|Gradientensuche]] deshalb entfernt, spart Material. Die Wandstärke ist fest, siehe [[ein-aufbau|Ein Aufbau, ein Lastfall]]. Decken zählen nicht mit.
 
-> **Abbildung (eine):** Geschoss vorher und nachher, tragende Wände farbig, entfernte hohl, m³ darunter.
+![Material beim Ausdünnen (Schema)](../abbildungen/how/structure/material_ausduennen.png)
 
 ## Definition
 
@@ -34,14 +34,12 @@ Ein Ziel des Projekts ist, mit weniger Holz zu bauen. Dafür muss sichtbar werde
 
 ## Beispiel
 
-| | Wert |
-|---|---|
-| Innenwand gesamt | 282 m |
-| nicht tragend | 216 m (77 %) |
-| eingespart | 216 × 2,8 × 0,15 ≈ 91 m³ |
-| tragend danach | 632 m, also ≈ 265 m³ |
-
-Die 91 m³ und 265 m³ sind aus der Formel abgeleitet und stehen nicht auf der Doku-Seite.
+| | Start | nach Ausdünnen |
+|---|---|---|
+| Innenwand entfernt | 0 von 282 m | 216 m (77 %) |
+| tragende Wandlänge | 848 m | 632 m |
+| tragendes BSP (Formel) | ≈ 356 m³ | ≈ 265 m³ (−91 m³) |
+| max. Ausnutzung | 0,55 | 0,96 (unter 1,0) |
 
 ## Grenzen
 

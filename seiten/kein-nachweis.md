@@ -18,9 +18,9 @@ quellen:
 
 # Kein statischer Nachweis
 
-Bei Benutzung des Tools entsteht schnell die Frage, ob das Tool die klassisch berechnete Statik ersetzen kann. Die Antwort ist nein. Der [[structure-surrogate|Structure Surrogate]] ist jedoch ein Werkzeug zum Sortieren, nicht zum Bemessen. Er sagt, welche von zwei Optionen günstiger ist und wo es eng wird, aber nicht, ob ein Gebäude hält. Er schätzt, statt zu rechnen, kennt nur einen festen Aufbau und eine vereinfachte Geometrie, siehe [[fe-trainingslayouts|FE-Trainingslayouts]]. Ein Ingenieur muss weiterhin das Gebäude prüfen und die Haftung übernehmen.
+Bei Benutzung des Tools entsteht schnell die Frage, ob das Tool die klassisch berechnete Statik ersetzen kann. Die Antwort ist nein. Der [[structure-surrogate|Structure Surrogate]] ist jedoch ein Werkzeug zum Sortieren, nicht zum Bemessen. Er sagt, welche von zwei Optionen günstiger ist und wo es eng wird ([[ausnutzung-p99|Ausnutzung p99]]), aber nicht, ob ein Gebäude hält. Er schätzt, statt zu rechnen, kennt nur einen festen Aufbau und eine vereinfachte Geometrie, siehe [[fe-trainingslayouts|FE-Trainingslayouts]]. Ein Ingenieur muss weiterhin das Gebäude prüfen und die Haftung übernehmen.
 
-> **Abbildung (eine):** Zwei Optionen nebeneinander, gleiche Fläche, unterschiedliche p99. Darunter der Hinweis "Vergleich, kein Nachweis".
+![Vergleich, kein Nachweis (Schema)](../abbildungen/how/structure/kein_nachweis.png)
 
 ## Warum kein Nachweis
 
@@ -34,9 +34,3 @@ Bei Benutzung des Tools entsteht schnell die Frage, ob das Tool die klassisch be
 | Bestand | das Gebäude darunter geht nur als Auflagerpunkte ein |
 
 Der Code selbst schreibt: Die Rangfolge ist relativ, kein Sicherheitscheck.
-
-## Was das Tool trotzdem leistet
-
-- Es zeigt früh, welche Wände tragen müssen, bevor ein Statiker einsteigt.
-- Es sortiert tausende Optionen in Sekunden, siehe [[ausnutzung-p99|Ausnutzung p99]].
-- Es schlägt Wände vor, die die Last am stärksten senken.

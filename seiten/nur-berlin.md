@@ -34,7 +34,3 @@ Die Frage, ob das Tool auch in anderen Städten funktioniert, betrifft nur die S
 3. Anderes Koordinatensystem und anderer Ursprung.
 
 Diese Liste ist eine Einschätzung, im Repo ist das nicht beschrieben (nicht belegt).
-
-## Antwort für das Gespräch
-
-"Die Methode ist ortsunabhängig. Eingebunden sind nur die Berliner Daten." (Einschätzung)
