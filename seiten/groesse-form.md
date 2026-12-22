@@ -22,7 +22,7 @@ quellen:
 
 # Größe und Form
 
-Nicht jedes Gebäude passt ins Tool. Die Grenzen kommen vor allem aus dem Eingaberaster des [[structure-surrogate|Structure Surrogate]]: 32 × 96 Knoten auf dem [[raster|Raster 0,625 m]] ergeben höchstens 19,375 × 59,375 m und 1 bis 5 Geschosse. Der [[apartment-mix|Apartment Mix]] kann nur Riegel und L, Innenhöfe und Staffelgeschosse gibt es nicht. Größere Gebäude werden nicht gesperrt: Es gibt eine Warnung, und die Strukturschritte entfallen.
+Nicht jedes Gebäude passt ins Tool. Die Grenzen kommen vor allem aus dem Eingaberaster des [[structure-surrogate|Structure Surrogate]]: 32 × 96 Knoten auf dem [[raster|Raster 0,625 m]] ergeben höchstens 19,375 × 59,375 m und 1 bis 5 Geschosse. Diese kommen aus klassischen Wohnbautiefen, die wegen der Belichtung meist nicht tiefer als 14.0 m werden und der brandschutzrechtlichen Schwelle bei 50.0m der offenen Bauweise. Der [[apartment-mix|Apartment Mix]] kann nur Riegel und L, Innenhöfe und Staffelgeschosse gibt es nicht. Größere Gebäude werden nicht gesperrt: Es gibt eine Warnung, und die Strukturschritte entfallen.
 
 ![Quelle: Hub, Structure Check, "How it works"](../abbildungen/how/structure/09.png)
 
