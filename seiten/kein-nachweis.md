@@ -26,7 +26,7 @@ Bei Benutzung des Tools entsteht schnell die Frage, ob das Tool die klassisch be
 
 | Grund | Was das bedeutet |
 |---|---|
-| Schätzung, keine Rechnung | Einzelwerte liegen etwa ±0,1 daneben, R² 0,749 |
+| Schätzung, keine Rechnung | Einzelwerte liegen etwa ±0,1 daneben, R² 0,96 |
 | Ein fester Aufbau | nur BSP 150 mm, ein vertikaler Lastfall, kein Wind |
 | Vereinfachte Geometrie | keine Öffnungen, keine Treppenkerne in den [[fe-trainingslayouts|FE-Trainingslayouts]], nur rechtwinklig im 0,625-m-Raster |
 | Lücken in der Dokumentation | Karamba-Version, Lasten in kN/m², Auflagermodellierung nicht festgehalten |

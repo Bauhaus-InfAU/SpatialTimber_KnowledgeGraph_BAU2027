@@ -24,7 +24,7 @@ quellen:
 
 Im Entwurfsprozess muss das Tragverhalten hundertfach bewertet werden: für jede Wohnungsaufteilung, jede Variante, jede verschobene Wand. Eine FE-Rechnung ist dafür zu langsam. Zugleich soll das Werkzeug nicht nur bewerten, sondern auch zeigen, wo eine zusätzliche Wand das Tragwerk am meisten verbessert. Ein neuronales Netz leistet beides: Es schätzt die Ausnutzung jedes Wand- und Deckenelements in Millisekunden, und sein Rückwärtsdurchlauf zeigt für jedes Rasterfeld, wie stark eine Wand dort helfen würde. Eingabe und Ausgabe sind Bilder desselben Rasters, ein Grundriss hinein, Karten der Ausnutzung und Deckenverformung je Bauteil heraus. Diese Bild-zu-Bild-Aufgabe legt ein U-Net nahe, hier mit ResNet-Encoder.
 
-![Quelle: Hub, Structure Check, "How it works"](../abbildungen/how/structure/12.png)
+![Netz schätzt das FE-Ergebnis (Schema)](../abbildungen/how/structure/an_surrogate.png)
 
 ## Input und Output
 
@@ -46,7 +46,7 @@ Im Entwurfsprozess muss das Tragverhalten hundertfach bewertet werden: für jede
 | Kennwert | Wert |
 |---|---|
 | Trainingsdaten | 184.550 synthetische Layouts, 21.000 Test, siehe [[fe-trainingslayouts|FE-Trainingslayouts]] |
-| Güte R² gesamt | 0,749 (Ausnutzung 0,686 bis 0,881) |
+| Güte R² gesamt | 0,96 (Ausnutzung 0,95 bis 0,99, Verformung 0,99) |
 | Beispiel | p99 277 % → 104 % mit 4 zusätzlichen Wänden |
 
 ## Grenzen

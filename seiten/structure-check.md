@@ -21,7 +21,7 @@ quellen:
 
 Wer Wände setzt, will sofort sehen, was das für das Tragwerk bedeutet, und am besten auch, welche Wand am meisten hilft. Der Structure Check macht den [[structure-surrogate|Structure Surrogate]] dafür bedienbar: Jede Änderung am Gebäude geht an das Modell, die Antwort kommt in wenigen Millisekunden als farbige Ausnutzungskarte. Hauptwert ist die [[ausnutzung-p99|Ausnutzung p99]]. Der Reiter "Ask the model" nutzt die [[gradientensuche|Gradientensuche]] und schlägt Wände zum Hinzufügen oder Herausnehmen vor.
 
-![Quelle: Hub, Structure Check, "How it works"](../abbildungen/how/structure/14.png)
+![Wand zeichnen, Wirkung sofort sehen (Schema)](../abbildungen/how/structure/an_structure_check.png)
 
 ## Input und Output
 
