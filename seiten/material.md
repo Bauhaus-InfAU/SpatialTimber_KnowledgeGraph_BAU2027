@@ -23,7 +23,7 @@ quellen:
 
 Ein Ziel des Projekts ist, mit weniger Holz zu bauen. Dafür muss sichtbar werden, was eine schlankere Tragstruktur bringt. Der Kennwert rechnet die tragende Wandlänge in Kubikmeter Brettsperrholz um. Jede Wand, die laut [[structure-surrogate|Structure Surrogate]] nicht tragen muss und die [[gradientensuche|Gradientensuche]] deshalb entfernt, spart Material. Die Wandstärke ist fest, siehe [[ein-aufbau|Ein Aufbau, ein Lastfall]]. Decken zählen nicht mit.
 
-![Material beim Ausdünnen (Schema)](../abbildungen/how/structure/material_ausduennen.png)
+![Material vorher und nachher (Schema)](../abbildungen/how/structure/material_balken.png)
 
 ## Definition
 
