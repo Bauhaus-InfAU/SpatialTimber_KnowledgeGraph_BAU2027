@@ -25,21 +25,21 @@ Ein Surrogate kann nur lernen, was in seinen Trainingsdaten steckt. Es brauchte 
 
 | | Wert |
 |---|---|
-| Programm | Karamba3D in Grasshopper, linear-elastisch (Version nicht dokumentiert) |
-| Bauteile | Wände und Decken BSP 150 mm, 5 Lagen, anisotrope Schalen mit Ersatzsteifigkeit nach Eurocode 5 |
+| Programm | Karamba3D in Grasshopper, linear-elastisch |
+| Bauteile | Wände und Decken BSP 150 mm, 5 Lagen, anisotrope Platten mit Ersatzsteifigkeit nach Eurocode 5 |
 | Last | ein Lastfall vertikal 1,35 G + 1,5 Q, kein Wind |
-| Anschlüsse | Linienanschluss Wand–Decke |
+| Anschlüsse | Linienlager zwischen Wand und Decke oder Wand und Wand|
 
 ## Umfang
 
 | | Wert |
 |---|---|
-| Gebäude | ca. 5.000 gerechnet (4.111 laut Projektnotiz, ungeklärt) |
+| Gebäude | ca. 5.000 gerechnet |
+| Augmentierung | 50-fach: Verschieben, 180° drehen, spiegeln |
 | Bereich | bis 50 × 16 m, 2 bis 5 Geschosse, Wände 3 bis 19 Rasterfelder |
 | Auflager | zufällig an den Langseiten |
 | Training | 184.550 Layouts in 110 Dateien |
 | Test | 21.000 |
-| Augmentierung | 50-fach: Verschieben, 180° drehen, spiegeln |
 | Ergänzung | Layouts ohne Wände, weil ein früheres Modell deren Versagen übersah |
 
 Viele Layouts versagen bewusst. Im ersten Datenpaket liegt die Spitzenausnutzung im Median bei etwa 7,8.
