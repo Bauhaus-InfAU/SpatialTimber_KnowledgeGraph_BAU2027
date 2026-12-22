@@ -17,7 +17,7 @@ quellen:
 
 # Ausnutzung p99
 
-Der [[structure-surrogate|Structure Surrogate]] liefert für jedes Pixel einen Ausnutzungswert, zum Vergleichen von Varianten braucht man aber eine Zahl. Das Maximum ist ungeeignet, weil einzelne Spitzen an punktförmigen Auflagern es verfälschen. p99 ist der Wert, unter dem 99 % der belasteten Pixel liegen, und damit robuster. Der [[structure-check|Structure Check]] zeigt ihn als Hauptwert, das Studio rankt Varianten standardmäßig danach. Er bleibt ein Vergleichswert, siehe [[kein-nachweis|Kein statischer Nachweis]].
+Der [[structure-surrogate|Structure Surrogate]] liefert für jedes Pixel einen Ausnutzungswert. Zum Vergleichen von Varianten braucht man aber eine Zahl. Das Maximum ist ungeeignet, weil einzelne Spitzen an punktförmigen Auflagern es verfälschen. p99 ist der Wert, unter dem 99 % der belasteten Pixel liegen, und damit robuster. Der [[structure-check|Structure Check]] zeigt ihn als Hauptwert, das Studio rankt Varianten standardmäßig danach. Er bleibt ein Vergleichswert, siehe [[kein-nachweis|Kein statischer Nachweis]].
 
 ![Quelle: Hub, Structure Check, "How it works"](../abbildungen/how/structure/15.png)
 
