@@ -27,7 +27,7 @@ import colorsys as _cs
 _NODE={n[0]:n[2][0] for n in N}
 def _grp_of(f):
   d=os.path.dirname(f)
-  k=os.path.basename(d) if os.path.basename(os.path.dirname(d))=='kg-pilotseiten' else os.path.basename(f)[:-3]
+  k=os.path.basename(d) if os.path.basename(os.path.dirname(d))=='details' else os.path.basename(f)[:-3]
   return _NODE.get(k,'werkzeuge')
 def _hx(h): h=h.lstrip('#'); return tuple(int(h[i:i+2],16)/255 for i in (0,2,4))
 _PAL={k:_cs.rgb_to_hls(*_hx(COL[k])) for k in ['werkzeuge','kennwerte','regeln','ki','daten']}  # orange gelb gruen blau lila
