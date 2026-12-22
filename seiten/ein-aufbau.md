@@ -33,10 +33,6 @@ Ein Surrogate kann nur die Dinge als Eingabe nehmen, die in seinen Trainingsdate
 | Kerne | nicht enthalten, gehen als BSP-Wände ein |
 | Geschosshöhe | 2,8 m im Studio für die Materialmenge; im Training nicht dokumentiert (nicht belegt) |
 
-## Antwort für das Gespräch
-
-"Das Modell rechnet einen festen Holzbau-Aufbau. Für einen anderen Aufbau müsste man neue FE-Daten rechnen und neu trainieren."
-
 ## Offen
 
 - Lasten in kN/m², Steifigkeiten und Karamba-Version sind nicht dokumentiert.
