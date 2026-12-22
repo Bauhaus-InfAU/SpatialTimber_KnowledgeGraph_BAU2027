@@ -24,7 +24,7 @@ quellen:
 
 # Grundrisse
 
-Je Wohnung gibt es meist mehrere regelkonforme Grundrisse, und jeder stellt seine Innenwände woanders hin. Alle Kombinationen exakt zu rechnen dauert zu lange. Deshalb nutzt das Tool den Gradienten des Structure Surrogate: Er zeigt je Pixel, wie stark eine Wand dort die Last erhöht. Je Kandidat wird er über die neuen Wände summiert, der kleinste wird eingesetzt, dann wird neu gerechnet. Die Kandidaten stammen aus dem [[archiv|Archiv]], gezeichnet im [[ki-entwurf|KI-Grundrissentwurf]].
+Je Wohnung gibt es meist mehrere regelkonforme Grundrisse, und jeder stellt seine Innenwände woanders hin. Alle Kombinationen exakt zu rechnen dauert zu lange. Deshalb nutzt das Tool den Gradienten des [[structure-surrogate|Structure Surrogate]]: Er zeigt je Pixel, wie stark eine Wand dort die Last erhöht. Je Kandidat wird er über die neuen Wände summiert, der kleinste wird eingesetzt, dann wird neu gerechnet. Die Kandidaten stammen aus dem [[archiv|Archiv]], gezeichnet im [[ki-entwurf|KI-Grundrissentwurf]].
 
 ![Grundrisswahl nach Gradient (Schema)](../abbildungen/how/structure/grundrisswahl_gradient.png)
 
