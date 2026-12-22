@@ -1,6 +1,6 @@
 ---
 zustaendig: Patrick
-bestaetigt: ""
+bestaetigt: "Patrick, 22.12.2026"
 titel: Ausnutzung p99
 gruppe: kennwerte
 gruppen: [kennwerte]
