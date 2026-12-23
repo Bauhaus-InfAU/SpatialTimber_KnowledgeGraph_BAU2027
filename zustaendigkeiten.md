@@ -44,17 +44,17 @@ Regel von Patrick (17.12.2026): Surrogate Patrick, Pipeline Martin, Layout Gener
 | Papers | Projekt | 3 | 3 von 3 | |
 
 
-## Iuliia (9 Themen, 37 Unterseiten)
+## Iuliia (9 Themen, 34 Unterseiten)
 
 | Thema | Gruppe | Unterseiten | Geschrieben | Bestätigt |
 |---|---|---|---|---|
 | Apartment Mix | Werkzeuge | 6 | 6 von 6 | |
-| Furnisher | Werkzeuge | 6 | 6 von 6 | |
+| Furnisher | Werkzeuge | 4 | 4 von 4 | |
 | Wohnungsaufteilung * | Regeln | 4 | 4 von 4 | |
 | Optionsbewertung * | Kennwerte | 5 | 5 von 5 | |
 | Möblierungsscore | Kennwerte | 4 | 4 von 4 | |
 | Swiss Dwellings * | Daten | 3 | 3 von 3 | |
-| HOWOGE-Katalog * | Daten | 3 | 3 von 3 | |
+| HOWOGE-Katalog * | Daten | 2 | 2 von 2 | |
 | Neufert 4.0 | Daten | 3 | 3 von 3 | |
 | Modell nicht immer gültig * | Grenzen | 3 | 3 von 3 | |
 

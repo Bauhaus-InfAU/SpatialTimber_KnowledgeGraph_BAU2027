@@ -32,8 +32,3 @@ Ein Surrogate kann nur die Dinge als Eingabe nehmen, die in seinen Trainingsdate
 | Öffnungen | nicht enthalten, Decken durchgehend |
 | Kerne | nicht enthalten, gehen als BSP-Wände ein |
 | Geschosshöhe | 2,8 m |
-
-## Offen
-
-- Lasten in kN/m², Steifigkeiten und Karamba-Version sind nicht dokumentiert.
-- Das Studio rechnet Material als tragende Wandlänge × 2,8 m × 0,15 m BSP.

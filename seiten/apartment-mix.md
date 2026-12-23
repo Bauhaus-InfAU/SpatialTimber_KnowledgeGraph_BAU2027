@@ -19,7 +19,7 @@ quellen:
 
 # Apartment Mix
 
-Ein Geschoss in Wohnungen zu teilen ist ein Puzzle aus Fläche, Mix, Kernen, Stützen und Fassade. Frei geschnitten entstehen leicht tiefe, dunkle oder unmöblierbare Wohnungen. Die Mix-Engine geht deshalb nach dem Grundsatz vor: erst das Programm, dann die Geometrie. Sie rechnet Zahl und Größe der Wohnungen aus, verteilt sie auf die Geschosse und schneidet auf dem Raster nach festen Regeln der [[regeln-aufteilung|Wohnungsaufteilung]], darunter die [[fassadenregel|Fassadenregel]]. Ein neuronales Netz war geplant, die Aufgabe erwies sich dafür als zu komplex.
+Ein Geschoss in Wohnungen zu teilen ist ein Puzzle aus Fläche, Wohnungsmix, Kernen, Stützen und Fassade. Schneidet man einfach drauflos, entstehen leicht zu tiefe, dunkle oder nicht möblierbare Wohnungen. Die Apartment-Mix-Engine arbeitet deshalb mit prozeduralen Algorithmen: Sie geht feste Schritte in einer festen Reihenfolge durch, und jeder Schritt berücksichtigt bestimmte Vorgaben. Zuerst rechnet sie das Programm aus, also wie viele Wohnungen welcher Größe ins Gebäude passen. Erst danach verteilt sie die Wohnungen auf die Geschosse und schneidet sie auf dem Raster zu, nach den Regeln der [[regeln-aufteilung|Wohnungsaufteilung]], darunter die [[fassadenregel|Fassadenregel]]. So lässt sich jedes Ergebnis auf eine Regel zurückführen. Ein neuronales Netz war geplant, die Aufgabe erwies sich dafür aber als zu komplex.
 
 ![Quelle: Hub, Apartment Mix, "How it works"](../abbildungen/how/mix/11_flure.png)
 
@@ -27,27 +27,13 @@ Ein Geschoss in Wohnungen zu teilen ist ein Puzzle aus Fläche, Mix, Kernen, St�
 
 | | |
 |---|---|
-| **Input** | Kontur (Riegel oder L), Kerne (Obergrenze 4 nicht belegt), Stützen, Geschosse, Mix, Wohnungen je Kern (Standard 4), Flurbreite 1,5 m |
+| **Input** | Kontur (Riegel oder L), Kerne, Stützen, Geschosse, Mix, Wohnungen je Kern (Standard 4), Flurbreite 1,5 m |
 | **Output** | bis 100 Optionen (Format apartment-mix-layouts v1) mit Wohnungsringen, Flächen, Eingängen, Fluren, Stützenstatus |
 
 ## So funktioniert es
 
-1. **Programm:** Netto = (Grundfläche × Geschosse − Kerne − Kernschatten − Flurzuschlag) / Wandfaktor 1,07 bis 1,13. Daraus Zahl und Größe der Wohnungen.
-2. **Verteilung** auf Geschosse: 10 Versuche aus 3 Strategien, bis 6 Kombinationen gehen weiter.
-3. **Erschließung:** Flur neben den Kernen; ist das Band gegenüber den Kernen tiefer als 8,75 m, Mittelflur.
-4. **Schneiden** auf dem Raster, zwei Verfahren: Apartments-first und Fragments.
-5. **Kombinieren** zu Gebäuden, Wände auf Stützen schieben, Strafpunkte vergeben (fehlende Wohnung +50, Regelverstoß +18).
-6. **Filtern:** 5 Geschossgruppen × 25 Gebäude = 125, Beinahe-Kopien raus, höchstens 100 Optionen. Danach [[bewertung-optionen|Optionsbewertung]] im Hub (möblierbar 0,6, Form 0,25, Tragwerk 0,15).
-
-## Ergebnis
-
-| Kennwert | Wert |
-|---|---|
-| Beispiel | Riegel 40 × 13,75 m, 3 Geschosse: 1.650 m² brutto, 21 Wohnungen, 32 Optionen in 18 s |
-| Effekt Fassadenregel und Mittelflur | Optionen mit mind. einer unmöblierbaren Wohnung bei 16,25 m Tiefe ~94 % → 0 % (12 Testaufbauten) |
-
-## Grenzen
-
-- Kein neuronales Netz: Das war geplant, die Aufgabe war dafür zu komplex.
-- L-Formen nur mit Apartments-first. Andere Umrisse (U, T) laufen über das umschließende Rechteck.
-- Die Doku nennt noch "bis 125 Optionen". Der Code kappt seit dem Filter für Beinahe-Kopien bei 100.
+1. **Programm:** Aus der Fläche des Gebäudes und dem gewünschten Mix rechnet die Engine aus, wie viele Wohnungen welcher Größe hineinpassen.
+2. **Verteilung:** Die Engine verteilt die Wohnungen auf die Geschosse. Dafür probiert sie drei Strategien in zusammen 10 Versuchen. Bis zu 6 dieser Verteilungen gehen in die nächsten Schritte.
+3. **Schneiden:** Die Engine schneidet jedes Geschoss auf dem Raster von 0,625 m in Wohnungen. Dafür hat sie zwei Verfahren: Das eine plant das ganze Geschoss auf einmal (Apartments-first), das andere teilt den Bereich um jeden Kern einzeln auf (Fragments).
+4. **Kombinieren und bewerten:** Die Engine setzt die Geschosse zu ganzen Gebäuden zusammen und schiebt Wohnungswände auf die Stützen. Dann bewertet sie jedes Gebäude. Eine fehlende Wohnung oder ein Regelverstoß verschlechtert die Bewertung stark, kleine Mängel nur wenig.
+5. **Auswählen:** Die Engine behält die 5 besten Verteilungen und je Verteilung die 25 besten Gebäude, zusammen also bis zu 125. Fast gleiche Gebäude fallen heraus, übrig bleiben höchstens 100 Varianten. Diese prüft danach die [[bewertung-optionen|Optionsbewertung]] im Design Studio auf Möblierbarkeit (60 %), Form (25 %) und Tragwerk (15 %).

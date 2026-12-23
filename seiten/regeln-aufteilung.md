@@ -21,7 +21,7 @@ quellen:
 
 # Wohnungsaufteilung
 
-Ein freier Schnitt durch ein Geschoss erzeugt leicht zu schmale Wohnungen, Türen ohne Platz oder Wände, die neben den Stützen enden. Der [[apartment-mix|Apartment Mix]] schneidet deshalb nach festen Regeln: Mindestbreiten, Mindesttiefen, ein Mittelflur bei tiefen Gebäuden und Platz für die Tür am Kern. Dazu gehören die [[fassadenregel|Fassadenregel]] und das Schieben der Wände auf [[kerne-stuetzen|Kerne und Stützen]]. Verstöße kosten Strafpunkte, und das Sortieren übernimmt den Rest.
+Teilt man ein Geschoss nur nach Fläche auf, entstehen leicht Wohnungen, die zu schmal für ein Zimmer sind, Türen ohne Platz davor oder Wände, die knapp neben einer Stütze enden. Der [[apartment-mix|Apartment Mix]] schneidet deshalb nach festen Regeln. Sie legen Mindestbreiten und Mindesttiefen fest, einen Mittelflur für tiefe Gebäude und genug Platz für jede Wohnungstür. Dazu gehören die [[fassadenregel|Fassadenregel]] und das Schieben der Wände auf [[kerne-stuetzen|Kerne und Stützen]]. Pläne, die eine Regel verletzen, stellt die Engine in der Rangfolge nach hinten oder verwirft sie ganz.
 
 ![Quelle: Hub, Apartment Mix, "How it works"](../abbildungen/how/mix/12.png)
 
@@ -30,17 +30,16 @@ Ein freier Schnitt durch ein Geschoss erzeugt leicht zu schmale Wohnungen, Türe
 | Regel | Wert |
 |---|---|
 | Mindestbreite jedes raumtiefen Teils | 3,75 m (6 Raster) |
-| Wohnung mit Fenstern zu beiden Seiten | mindestens 4,375 m breit (7 Raster) |
-| Schmale 1-Zimmer-Wohnung (Fassade < 4,375 m) | mindestens 8,75 m tief |
-| Mittelflur | wenn der Bereich gegenüber den Kernen tiefer als 8,75 m ist, Breite 1,875 m |
-| Tür am Kern | braucht 1,25 m, sonst 1,875 m Flurkante |
-| Flurende | 3 Raster in der letzten bedienten Wohnung |
-| Wand auf Stütze | bis 3 Raster schieben, Tausch der Nachbarn bis 12 |
-| Umtypen | Wohnung außerhalb ihres Typbereichs (Toleranz 5 %, mind. 1 m²) wird umbenannt (+3 Strafpunkte) |
+| Wohnung mit Fenstern zu beiden Seiten | insgesamt mindestens 4,375 m breit (7 Raster) |
+| Mittelflur | 1,875 m breit (3 Raster), sobald das Wohnungsband gegenüber den Kernen sonst tiefer als 8,75 m wäre |
+| Platz für die Wohnungstür | 1,25 m gemeinsame Kante, wenn die Tür direkt am Kern liegt, sonst 1,875 m Kante am Flur |
+| Flurende | Der Flur läuft noch 1,875 m (3 Raster) an der letzten Wohnung entlang, die er erschließt, und endet dann. |
+| Wand auf Stütze | Wand um bis zu 1,875 m (3 Raster) verschieben oder zwei Nachbarwohnungen tauschen, wenn die Stütze bis zu 7,5 m (12 Raster) entfernt ist |
+| Umtypen | Liegt die Fläche außerhalb des Bereichs ihres Typs (Toleranz 5 % der Grenze, mindestens 1 m²), zählt die Wohnung als der Typ, zu dessen Bereich sie passt. |
 
 ## Stützenstatus
 
-- bedient: Eine Wand irgendeines Geschosses trifft die Stütze. Gebäudeecken und Kernflanken zählen immer.
-- unbedient: keine Wand dort, aber Platz für eine spätere Trennwand (+4).
-- "awkward": Auf jedem Geschoss steht eine Wand bis 4 Raster daneben, zu nah für einen Raum, zu weit zum Schieben (+40). Solche Gebäude fallen weg.
-- Stützen stehen an der Fassade, 3,75 bis 6,25 m auseinander.
+- Bedient: Auf mindestens einem Geschoss endet eine Wohnungswand an der Stütze. Stützen an Gebäudeecken und an den Seiten der Kerne gelten immer als bedient.
+- Unbedient: Keine Wand trifft die Stütze. Auf mindestens einem Geschoss ist aber genug Abstand, mindestens 3,125 m (5 Raster), für eine spätere Trennwand.
+- Ungünstig: Auf jedem Geschoss endet eine Wand höchstens 2,5 m (4 Raster) neben der Stütze. Das ist zu nah für einen Raum dazwischen. Gebäude mit solchen Stützen bietet die Engine nicht an, solange es Gebäude ohne sie gibt.
+- Die Stützen stehen an der Fassade, 3,75 m bis 6,25 m voneinander entfernt.

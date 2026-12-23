@@ -40,4 +40,3 @@ Werkzeuge, die zusammenarbeiten sollen, brauchen ein gemeinsames Maß, sonst pas
 - Surrogate-Raster 32 × 96 Knoten, also höchstens 19,375 × 59,375 m, siehe [[groesse-form|Größe und Form]].
 - Nur rechtwinklige Grundrisse.
 - Grundrisse lassen sich in ganzen Bändern strecken.
-- Warum gerade 0,625 m, ist im Repo nicht begründet (nicht belegt).

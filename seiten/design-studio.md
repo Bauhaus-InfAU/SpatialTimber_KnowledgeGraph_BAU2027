@@ -54,6 +54,6 @@ Die einzelnen Werkzeuge lösen jeweils einen Teil der Aufgabe, ein Entwurf brauc
 
 ## Grenzen
 
-- Chat, Brief- und Research-Jobs brauchen Internet. Einschätzung: Auch Entwurfsjobs, denn sie laufen über Claude Code oder Codex.
+- Chat, Brief- und Research-Jobs brauchen Internet. Auch Entwurfsjobs brauchen Internet, denn sie laufen über Claude Code oder Codex.
 - Ins Archiv kommt ein Grundriss nur per Klick des Architekten.
 - Nur Riegel oder L, höchstens 5 Geschosse, Geschosshöhe fest 2,8 m. Kein Tragwerksnachweis.

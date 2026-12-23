@@ -36,7 +36,7 @@ Ein Grundriss kann alle Maßregeln erfüllen und trotzdem unbewohnbar sein, weil
 ## So funktioniert es
 
 1. Läuft nicht als eigener Schritt am Ende, sondern als Prüfung in jedem Grundrissschritt.
-2. Jedes Möbel wird an jeder Stelle entlang der Wände probiert, Türen, Fenster und Freiflächen bleiben frei.
+2. Jedes Möbel wird an jeder Stelle entlang der Wände probiert, Türen, Fenster und Bewegungsflächen bleiben frei.
 3. Möbel passt an 2 oder mehr Stellen: 1; an einer: 0,75; nirgends: 0; nur kleinere Größe: × 0,85.
 4. Raumscore gewichtet die Möbel (Bett 60 %, Schrank 40 %), Wohnungsscore = Mittel nach Raumfläche.
 5. Möbelmaße folgen dem [[howoge|HOWOGE-Katalog]] (Planungskatalog V 2.0, 2016), teils etwas kleiner.
@@ -52,4 +52,4 @@ Ein Grundriss kann alle Maßregeln erfüllen und trotzdem unbewohnbar sein, weil
 ## Grenzen
 
 - Prüft Möblierbarkeit, nicht Wohnqualität.
-- Dusche und WC haben kleinere Freiflächen als der Katalog, der Schrank ist 30 cm weniger tief.
+- Dusche und WC haben kleinere Bewegungsflächen als der Katalog, der Schrank ist 30 cm weniger tief.

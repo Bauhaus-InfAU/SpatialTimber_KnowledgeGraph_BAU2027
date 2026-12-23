@@ -29,8 +29,6 @@ Ergebnisse aus Forschungsprojekten gelten erst, wenn sie begutachtet veröffentl
 | Rooftop Chess: Automated Design of Mixed Housing Vertical Extensions | CAADRIA 2027 | angenommen, noch ohne DOI |
 | Bridging the Gap: Enhancing AI-Generated Floor Plans with Multi-Modal Data Integration | CAAD Futures 2025 | im Druck, Springer CCIS 2941 |
 
-Autorenlisten der Papers stehen nicht im Repo.
-
 ## Unterschied Paper und Demonstrator
 
 - Das eCAADe-Paper nutzte einen früheren Datensatz (1.768 aus 18.510 Wohnungen) und Reward-Adapter für "performance-aware control".

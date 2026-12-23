@@ -20,29 +20,24 @@ quellen:
 
 # Möblierungsscore
 
-Bewohnbarkeit lässt sich schlecht in Regeln fassen, aber gut daran messen, ob die Möbel passen. Der Möblierungsscore zählt, wie viele gültige Lagen der [[furnisher|Furnisher]] für jedes Pflichtmöbel findet: zwei oder mehr Lagen geben den vollen Wert, eine Lage weniger, keine Lage nichts. Daraus werden Raum- und Wohnungswerte von 0 bis 100. Die Möbel folgen dem [[howoge|HOWOGE-Katalog]]. Ab 90 gilt eine Wohnung als möblierbar, das ist Kriterium 24 der [[24-kriterien|Entwurfskriterien]].
+Ob eine Wohnung bewohnbar ist, lässt sich schwer in Regeln fassen. Man kann es aber gut daran messen, ob die nötigen Möbel hineinpassen. Der Möblierungsscore zählt, an wie vielen gültigen Stellen der [[furnisher|Furnisher]] jedes Pflichtmöbel aufstellen kann. Zwei oder mehr Stellen geben den vollen Wert, eine Stelle weniger, keine Stelle nichts. Daraus entstehen Werte von 0 bis 100 je Raum und je Wohnung. Die Möbel folgen dem [[howoge|HOWOGE-Katalog]]. Ab 90 gilt eine Wohnung als möblierbar, das ist Kriterium 24 der [[24-kriterien|Entwurfskriterien]].
 
-![Quelle: Hub, Furnisher, "How it works"](../abbildungen/how/furnisher/06.png)
+![Quelle: Hub, Furnisher, "How it works", Möbel mit dem Furnisher gerechnet](../abbildungen/how/furnisher/14_moebel.png)
 
 ## Berechnung
 
 | Stufe | Regel |
 |---|---|
-| Möbel | 0 Lagen → 0, 1 Lage → 0,75, 2 und mehr → 1; nur eine spätere Variante passt → × 0,85 |
-| Raum | 100 × Σ Wert × Gewicht; Ersatzteil −2 Punkte; 1-Zimmer-Wohnzimmer ohne Esstisch −10 |
-| Gewichte | Schlafzimmer Bett 0,6, Schrank 0,4; Kinderzimmer 0,7 / 0,3; sonst gleich |
-| Wohnung | flächengewichtetes Mittel der Räume, Flure ohne Wertung |
+| Möbel | an keiner Stelle 0, an einer Stelle 0,75, an zwei und mehr Stellen 1; passt nur eine Ausweichvariante, zählt der Wert zu 85 % |
+| Raum | 100 × Summe aus Möbelwert mal Gewicht; ein Ersatzteil zieht je nach Regel 2 bis 15 Punkte ab |
+| Gewichte | Schlafzimmer: Bett 0,6, Schrank 0,4; Kinderzimmer: Bett 0,7, Schrank 0,3; sonst zählen alle Möbel gleich |
+| Wohnung | Mittel der Raumwerte, gewichtet nach Raumfläche; Flure werden nicht bewertet |
 
 ## Werte
 
 | | Wert |
 |---|---|
-| Archiv | 90 bis 100, Median 97 |
-| Neufert-Bestand | 36,8 % der Wohnungen ≥ 90 |
+| Archiv | 78 bis 100, Median 97; jede Wohnung, die die Entwurfskriterien erfüllt, hat mindestens 90 |
+| Neufert-Bestand | 36,8 % der Wohnungen erreichen mindestens 90 |
 | Beispiel | Schlafzimmer 85, Kinderzimmer 100, Wohnzimmer 100, Bad 98, Küche 75, Wohnung 93,6 |
-| Schwellen in stc | Qualität ≥ 90 und jeder Raum möbliert; Untergrenze ≥ 60 |
-
-## Grenzen
-
-- 0,75, 0,85 und die Gewichte sind nicht begründet dokumentiert. Die 2 Punkte schon: Bei 5 Punkten fielen 31 statt 7 Wohnungen unter 90.
-- Die Kriterienliste fragt selbst, ob neben 90 die Untergrenze 60 bleiben soll.
+| Möblierbar im Design Studio | mindestens 90 Punkte und in jedem Raum alle Möbel |

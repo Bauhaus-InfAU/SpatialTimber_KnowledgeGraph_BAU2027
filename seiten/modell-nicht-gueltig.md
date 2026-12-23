@@ -21,7 +21,7 @@ quellen:
 
 # Modell nicht immer gültig
 
-Ein Diffusionsmodell malt Pixel, es kennt keine Regeln. Der [[layout-generator|Layout Generator]] trifft deshalb manchmal die Zimmerzahl nicht oder malt Räume ohne Zugang. Häufigster Fehler ist ein Schlafzimmer zu wenig. Dazu kommt, dass das Modell nur an knapp 2.000 Wohnungen aus [[swiss-dwellings|Swiss Dwellings]] gelernt hat. Deshalb wird jeder Entwurf danach geprüft, repariert und an den [[24-kriterien|Entwurfskriterien]] gemessen. Nur gültige Entwürfe kommen in Nutzung.
+Der [[layout-generator|Layout Generator]] ist ein Bildmodell. Er malt für jede Rasterzelle einer Wohnung eine Raumart, kennt aber keine Planungsregeln. Deshalb trifft er manchmal die Zimmerzahl nicht oder malt Räume ohne Zugang. Der häufigste Fehler sind zu wenige Schlafzimmer. Dazu kommt, dass das Modell nur mit 1.587 Wohnungen aus [[swiss-dwellings|Swiss Dwellings]] trainiert wurde. Deshalb wird jeder Entwurf danach geprüft, wenn nötig repariert und an den [[24-kriterien|Entwurfskriterien]] gemessen. Die Anwendungen zeigen, welche Entwürfe die Prüfung bestehen.
 
 ![Quelle: Hub, Layout Generator, "How it works"](../abbildungen/how/layout/21.png)
 
@@ -29,21 +29,23 @@ Ein Diffusionsmodell malt Pixel, es kennt keine Regeln. Der [[layout-generator|L
 
 | Klasse | Bedeutung |
 |---|---|
-| EXACT_VALID | Zimmerzahl, je 1 Wohnzimmer und Küche, ≥ 1 Bad, alles erreichbar, Räume im Rahmen der Trainingsdaten |
-| COUNT_FALLBACK | bei 3 oder 4 gewünschten Schlafzimmern fehlen 1 bis 2, sonst gültig |
-| INVALID | Rest |
+| gültig (EXACT_VALID) | richtige Zimmerzahl, je 1 Wohnzimmer und Küche, mindestens 1 Bad, alle Räume erreichbar, Räume im Rahmen der Trainingsdaten |
+| knapp daneben (COUNT_FALLBACK) | 3 oder 4 Schlafzimmer gewünscht, 1 oder 2 fehlen, sonst alles erfüllt |
+| ungültig (INVALID) | alle übrigen |
+
+Die Engine des Modells ordnet jeden Entwurf einer dieser drei Klassen zu. "Im Rahmen der Trainingsdaten" heißt: Jeder Raum liegt bei 14 Formmaßen zwischen dem kleinsten und dem größten Wert, den Räume derselben Art in den Trainingswohnungen hatten.
 
 ## Beispiele
 
 | Lauf | Ergebnis |
 |---|---|
-| AUTO50 (Engine-App) | 6 Versuche: 3 EXACT_VALID, 3 INVALID |
-| FIXED4, gleiche Wohnung | 4 Versuche: 2 EXACT_VALID, 2 INVALID |
-| "Deep" 8,13 × 13,75 m, 4 Zimmer (Hub-App) | 8 Entwürfe, richtige Zimmerzahl: 1 roh, 3 nach Bearbeitung |
-| Studio-Test, 20 Wohnungen, je 5 Versuche | 19 mit richtiger Zimmerzahl, 7 regelkonform |
+| Automatischer Lauf in der Test-App des Modells | 6 Versuche: 3 gültig, 3 ungültig |
+| Fester Lauf mit 4 Versuchen, gleiche Wohnung | 2 gültig, 2 ungültig |
+| Wohnung "Deep", 8,13 × 13,75 m, 4 Zimmer, in der App des Layout Generators | 8 Entwürfe, richtige Zimmerzahl: 1 wie gemalt, 3 nach der Nachbearbeitung |
+| Test im Design Studio, 20 Wohnungen, je 5 Versuche | 19 mit richtiger Zimmerzahl, 7 bestehen alle Prüfungen |
 
 ## Grenzen
 
-- Für das finale Modell gibt es keine Gültigkeitsrate, der Test ist versiegelt. Das eCAADe-Paper nennt für ein früheres Modell an einer Wohnung 51 % gültig, mit Reward-Adaptern 80 %.
-- Stützpunkte kommen im Training aus echten Raumgrenzen, in der Anwendung aus dem Gebäude oder von Hand.
-- Einschätzung: Die Beispiele sind Einzelläufe und keine Statistik.
+- Für das endgültige Modell gibt es keine Gültigkeitsquote, weil der Testteil der Daten gesperrt ist. Der Beitrag zur Konferenz eCAADe 2026 nennt für ein früheres Modell an einer Wohnung 51 % gültige Grundrisse. Mit nachträglich trainierten Zusatzmodulen, die das Modell zu vollständigen, gut erschlossenen und geometrisch sauberen Grundrissen lenken, waren es 80 %. Die Unterlagen des endgültigen Modells führen solche Zusatzmodule nicht auf.
+- Die Stützpunkte an der Fassade stammen im Training aus echten Raumgrenzen, in der Anwendung aus dem Gebäude oder von Hand.
+- Die Beispiele sind Einzelläufe und keine Statistik.

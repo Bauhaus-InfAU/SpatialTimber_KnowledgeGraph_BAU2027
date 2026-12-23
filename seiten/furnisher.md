@@ -20,36 +20,35 @@ quellen:
 
 # Furnisher
 
-Ob ein Grundriss bewohnbar ist, entscheidet sich an den Möbeln. Maßregeln allein sagen das nicht, und von Hand prüfen ist bei tausenden Grundrissen unmöglich. Der Furnisher automatisiert diese Prüfung: Er platziert die Pflichtmöbel jedes Raums samt Bewegungsfläche, freien Türbereichen und Fensterregeln, tastet dazu jede Wand ab und sucht bei Bedarf andere Positionen oder Ersatzteile. Das Ergebnis ist der [[moeblierungsscore|Möblierungsscore]] je Raum und Wohnung. Er läuft im Browser, als Kommandozeile und in Grasshopper.
+Ob ein Grundriss bewohnbar ist, zeigt sich erst an den Möbeln. Maßregeln für Räume sagen das nicht sicher, und von Hand lässt sich das bei tausenden Grundrissen nicht prüfen. Der Furnisher übernimmt diese Prüfung. Er stellt in jeden Raum die Möbel, die der Raumtyp braucht, jedes mit seiner Bewegungsfläche. Dabei hält er Türbereiche frei und beachtet Fenster. Er zählt, an wie vielen Stellen jedes Möbel passt, und probiert kleinere Ersatzteile, wenn ein Möbel nirgends passt. Daraus entsteht der [[moeblierungsscore|Möblierungsscore]] je Raum und Wohnung. Die Idee, eine Wohnung danach zu bewerten, wie gut und wie vielfältig sie sich möblieren lässt, stammt aus dem HOWOGE-Katalog und aus der Forschung von Ramon Weber ([Weber, Mueller, Reinhart: "A hypergraph analysis framework shows carbon reduction potential of effective space use in housing", Nature Communications 2024](https://doi.org/10.1038/s41467-024-52506-z)).
 
-![Quelle: Hub, Furnisher, "How it works"](../abbildungen/how/furnisher/14.png)
+![Quelle: Hub, Furnisher, "How it works", Möbel mit dem Furnisher gerechnet](../abbildungen/how/furnisher/14_moebel.png)
 
 ## Input und Output
 
 | | |
 |---|---|
-| **Input** | Räume als Polygone in Metern mit Namen, Türpunkte, Fensterpunkte, Wohnungstyp 1 bis 4, optional Raumfläche |
-| **Output** | je Raum Score 0 bis 100 und "möbliert ja/nein", je Möbel Lage und Ersatzteil |
-| **Wohnung** | flächengewichtetes Mittel der Räume, Flure zählen nicht, siehe [[moeblierungsscore|Möblierungsscore]] |
+| **Input** | Räume als Umrisse mit Raumtyp, Türpunkte, Fensterpunkte |
+| **Output** | je Raum eine Punktzahl von 0 bis 100, die Lage jedes Möbels, die Zahl seiner möglichen Stellen und ein verwendetes Ersatzteil |
+| **Wohnung** | Aus den Raumwerten entsteht ein Wert für die ganze Wohnung, der [[moeblierungsscore|Möblierungsscore]]. |
 
 ## So funktioniert es
 
-1. Türbereiche 0,90 m (Bad, WC 0,80 m) bleiben frei.
-2. Möbel kommen in fester Reihenfolge, zum Beispiel Schlafzimmer: Bett, dann Schrank. Jede Variante wird auch gespiegelt versucht.
-3. Jede Wand wird in 40 Schritten abgetastet. Gültig ist eine Lage, wenn Möbel und Bewegungsfläche frei sind. Belegte Flächen werden danach abgezogen.
-4. Bleibt ein Raum unvollständig, sucht die Engine andere Positionen (bis 300 Läufe), dann Ersatzteile. Ein Ersatzteil kostet 2 Punkte je Raum. Passt nur eine spätere Variante, zählt das Möbel × 0,85.
+1. Jeder Raum wird für sich allein möbliert und bewertet. Der Wert der Wohnung ist der Mittelwert aus allen Räumen, nach ihrer Fläche gewichtet.
+2. In jedem Raum bleibt zuerst die Fläche neben der Tür frei, damit man den Raum betreten und durchqueren kann.
+3. Dann stellt der Furnisher die Möbel in einer festen Reihenfolge auf, das wichtigste Möbel zuerst: im Schlafzimmer zum Beispiel erst das Bett, dann den Schrank. Diese Reihenfolge lässt sich im Furnisher selbst ändern.
+4. Für jedes Möbel probiert der Furnisher möglichst viele Stellen und Ausrichtungen aus und nimmt eine, an der das Möbel mit seiner Bewegungsfläche Platz hat.
 
 ## Ergebnis
 
 | Kennwert | Wert |
 |---|---|
-| Möbelbibliothek | 4 Sätze (je Wohnungsgröße), 50 Teile in 80 Varianten, davon 14 Ersatzteile |
-| Möbelwert | 0 Positionen → 0, 1 → 0,75, 2 und mehr → 1 |
-| Schwelle im Tool | Wohnung ≥ 90, jeder Raum möbliert; daneben Untergrenze 60 |
-| Vergleich Bestand | 20.419 Schweizer Wohnungen, 36,8 % erreichen ≥ 90, siehe [[neufert|Neufert 4.0]] |
+| Möbelbibliothek | Eigene Möbel je Wohnungsgröße, für Wohnungen mit 1 bis 5 Zimmern. Zusammen 58 Möbel in 91 Varianten, davon 22 kleinere Ersatzteile |
+| Bewertung eines Möbels | Jedes Möbel bekommt mehr Punkte, wenn es an mehreren Stellen im Raum stehen kann, und keine, wenn es nirgends Platz findet. So werden Wohnungen bevorzugt, die sich auf mehrere Arten einrichten lassen. |
+| Möblierbar im Design Studio | Eine Wohnung gilt als möblierbar, wenn sie mindestens 90 Punkte erreicht und in jedem Raum alle Möbel stehen. |
+| Vergleich mit gebauten Wohnungen | Von 20.419 gebauten Schweizer Wohnungen erreichen 36,8 % diese 90 Punkte, siehe [[neufert|Neufert 4.0]]. |
 
 ## Grenzen
 
-- Nicht geprüft: Wege durch die Wohnung, Tageslicht, Schall, Kosten, Flur, Abstellraum, Balkon.
-- Werte 0,75 und 0,85 sowie die Gewichte sind nirgends begründet.
-- Einige Bewegungsflächen kleiner als im [[howoge|HOWOGE-Katalog]] (Schrank 30 cm weniger tief, Dusche, WC). Die Möbel selbst haben Katalogmaß.
+- Nicht geprüft werden Wege durch die Wohnung, Tageslicht, Schall und Kosten. Flure, Abstellräume und Balkone werden nicht möbliert.
+- Einige Bewegungsflächen sind kleiner als im [[howoge|HOWOGE-Katalog]]: beim Schrank 30 cm weniger tief, bei Dusche und WC ebenfalls kleiner. Die Möbel selbst haben die Maße des Katalogs.

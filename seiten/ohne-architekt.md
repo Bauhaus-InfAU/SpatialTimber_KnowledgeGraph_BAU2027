@@ -31,7 +31,7 @@ Tausende Grundrisse einzeln von Architekten prüfen zu lassen, ist im Projekt ni
 
 ## Was nicht geprüft ist
 
-- Einschätzung: Raumfolge, Blickbeziehungen, Wohnqualität deckt kein Kriterium ab.
+- Raumfolge, Blickbeziehungen und Wohnqualität deckt kein Kriterium ab.
 - 7 beschriebene, aber nicht aktive Kriterien
 - ob Tageslicht und Flurfläche gut genug sind (Ziele, keine Pflicht); Schächte sind nur ein Kennwert
 - keine Bauordnungsprüfung: Kriterien und Kennwerte sind die des Projekts

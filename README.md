@@ -17,14 +17,14 @@ Der Knowledge Graph für den Messestand auf der BAU 2027 in München. Das 1-Minu
 ```
 kg_morph_prototyp.html     fertiger Prototyp (erzeugt, nicht von Hand ändern)
 seiten/                    43 Themenseiten (Ebene 1), eine Markdown-Datei pro Thema
-seiten/details/<thema>/    161 Unterseiten (Ebene 2), 01.md, 02.md, ...
+seiten/details/<thema>/    158 Unterseiten (Ebene 2), 01.md, 02.md, ...
 abbildungen/               Bilder, die von den Seiten verwendet werden
 zustaendigkeiten.md        wer welche Seiten prüft
 docs/                      Prüfliste und Schreibregeln
 skripte/                   Generator für den Prototyp
 ```
 
-Hierarchie: SpatialTimber (Mitte) → 8 Gruppen (Pipeline, Regeln, Kennwerte, Daten, Werkzeuge, Projekt, Grenzen, Modelle) → 43 Themen → 161 Unterseiten. Die Gruppen, Themen und Querverbindungen stehen in `skripte/nodes.py`.
+Hierarchie: SpatialTimber (Mitte) → 8 Gruppen (Pipeline, Regeln, Kennwerte, Daten, Werkzeuge, Projekt, Grenzen, Modelle) → 43 Themen → 158 Unterseiten. Die Gruppen, Themen und Querverbindungen stehen in `skripte/nodes.py`.
 
 ## Eure Seiten finden und bestätigen
 

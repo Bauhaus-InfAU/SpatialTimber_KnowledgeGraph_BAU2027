@@ -61,4 +61,3 @@ Gute Grundrisse zu entwerfen dauert, live auf der Messe wie im Entwurf. Deshalb 
 
 - Kein Architekt hat die Grundrisse einzeln geprüft. Nur die 9 aus Studio-Jobs hat eine Person bestätigt.
 - Ungleich verteilt: bis zu 29 Grundrisse je Kontur, 228 Konturen mit nur einem. Eine frei gezeichnete Kontur hat oft keinen Treffer.
-- 1.762 ist der aktuelle Stand (App, README, Testdaten vom 09.12.2026). Kommentare und Tests des Studio-Servers nennen 1.711. Vermutlich ist das ein älterer Archivstand.

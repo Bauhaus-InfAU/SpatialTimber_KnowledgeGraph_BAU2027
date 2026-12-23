@@ -57,4 +57,3 @@ Das Archiv braucht tausende Grundrisse, die alle Regeln erfüllen. Ein Bildmodel
 
 - [[ohne-architekt|Ohne Architektenprüfung]]: Die Regeln sind geprüft, die Qualität nicht.
 - Im Refill-Batch lief kein zweiter KI-Prüfer mit (`--no-review`).
-- Ob Codex ohne Web lief, ist im Repo nicht festgelegt (nicht belegt).

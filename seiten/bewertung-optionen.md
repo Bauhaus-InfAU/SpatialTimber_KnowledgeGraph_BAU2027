@@ -45,4 +45,3 @@ Optionen, die eine gesperrte Wohnung zerschneiden oder eine unmögliche Wohnung 
 
 - Gewichte einstellbar, Standard 60 / 25 / 15, "program" 0.
 - Zusatzkriterien wählbar: Fassade, zweiseitig, Erschließung.
-- Die Mix-App selbst rechnet ohne structure.

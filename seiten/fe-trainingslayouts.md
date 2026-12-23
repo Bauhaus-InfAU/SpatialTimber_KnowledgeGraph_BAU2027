@@ -47,5 +47,3 @@ Viele Layouts versagen bewusst. Im ersten Datenpaket liegt die Spitzenausnutzung
 ## Grenzen
 
 - Kerne und Öffnungen nicht modelliert, Decken immer durchgehend.
-- Lasten in kN/m² und Auflagermodellierung in Karamba nicht dokumentiert. Bereich und Auflagerlage nennt nur Patrick, nicht die Modellkarte.
-- Trainingsdaten und -code liegen nicht im Repo.

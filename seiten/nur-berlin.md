@@ -32,5 +32,3 @@ Die Frage, ob das Tool auch in anderen Städten funktioniert, betrifft nur die S
 1. LoD2-Gebäude und Kataster der Stadt.
 2. Eine angepasste Aufbereitung wie fetch_berlin.py.
 3. Anderes Koordinatensystem und anderer Ursprung.
-
-Diese Liste ist eine Einschätzung, im Repo ist das nicht beschrieben (nicht belegt).

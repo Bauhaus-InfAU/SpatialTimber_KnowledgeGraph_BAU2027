@@ -26,7 +26,6 @@ Beim Schneiden der Wohnungen entstanden anfangs tiefe Wohnungen mit zu wenig Fas
 - Fensterräume = Zimmerzahl des Typs (3-Zimmer: 3).
 - Jeder Fensterraum braucht 2,5 m gerade Fassade (4 Raster). Am offenen Ende eines Abschnitts reicht das Fenster, 1,25 m.
 - Hat die Wohnung nur einen geraden Abschnitt, muss sie auch mit 1 Raster weniger bestehen. Beispiel 3-Zimmer: 13 Raster, 8,125 m.
-- Schmale 1-Zimmer-Wohnung (Fassade unter 4,375 m): mindestens 8,75 m tief.
 - Verstoß kostet in der Engine +50 Strafpunkte je Wohnung, so viel wie eine fehlende Wohnung.
 - Gebäude mit Fassadenverstoß fallen weg, solange es bessere gibt. Diese Prüfung kommt vor der Stützenprüfung.
 - Beim Schneiden schätzen beide Verfahren die Fassade. Das Urteil am Ende ist exakt.

@@ -38,8 +38,3 @@ Wer das Tool nachnutzen will, fragt zuerst, was erlaubt ist. Der größte Teil i
 | Swiss-Dwellings-Teilmenge | keine Lizenz angegeben, nicht veröffentlicht |
 | Berlin-Daten | dl-de/zero-2.0; OSM ODbL |
 | Logos der Geldgeber und Universitäten | nicht zur Weiternutzung lizenziert |
-
-## Offen
-
-- Ob Apache-2.0-Gewichte aus GPL-Code und lizenzlosen Daten so haltbar sind, ist nicht geprüft. Das ist eine Frage für die Rechtsabteilung, nicht für das Tool.
-- Die gepinnten Furnisher-Stände im Demonstrator stammen von vor der MIT-Lizenz.

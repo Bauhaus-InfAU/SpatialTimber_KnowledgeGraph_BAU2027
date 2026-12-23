@@ -17,9 +17,7 @@ quellen:
 
 # HOWOGE-Katalog
 
-Damit Wohnungsgrößen und Möbel nicht frei erfunden sind, braucht das Tool eine fachliche Grundlage aus der Praxis. Diese liefert der Planungskatalog einer Berliner Wohnungsbaugesellschaft. Der [[apartment-mix|Apartment Mix]] übernimmt daraus Wohnungstypen und Größen. Der [[furnisher|Furnisher]] übernimmt die Möbel und Bewegungsflächen und prüft sie automatisch, siehe [[moeblierungsscore|Möblierungsscore]]. An einigen Stellen weicht die Engine bewusst etwas vom Katalog ab.
-
-![Quelle: Deck v35](../abbildungen/deck/18_howoge_animation_poster.jpg)
+Wohnungsgrößen und Möbel sollen nicht frei erfunden sein, sondern sich auf eine erprobte Planungspraxis stützen. Diese Grundlage liefert die HOWOGE, eine Berliner Wohnungsbaugesellschaft, mit ihrem Planungskatalog von 2016. Der [[apartment-mix|Apartment Mix]] übernimmt von der HOWOGE die Wohnungstypen und ihre Zielgrößen. Der [[furnisher|Furnisher]] übernimmt aus dem Katalog die Möbel mit ihren Bewegungsflächen und prüft automatisch, ob sie in die Räume passen, siehe [[moeblierungsscore|Möblierungsscore]]. In einigen Punkten weicht die Engine vom Katalog ab.
 
 ## Wohnungstypen im Mix (Standard)
 
@@ -31,20 +29,22 @@ Damit Wohnungsgrößen und Möbel nicht frei erfunden sind, braucht das Tool ein
 | 4-Zimmer | 20 % | 93 m² | 80 bis 100 m² |
 | 5-Zimmer | 10 % | 100 m² | 100 bis 115 m² |
 
-Ziel und Bereich: laut Code aus dem HOWOGE-Brief, übernommen aus der Grasshopper-Definition. Die Anteile nennt nur die README "HOWOGE figures". Ob sie im Katalog stehen, ist nicht belegt. Alle Werte lassen sich in der App ändern.
+Zielfläche und Bereich stammen laut Code aus Vorgaben der HOWOGE und wurden aus der Grasshopper-Definition des Projekts übernommen. Alle Werte lassen sich in der App ändern.
 
 ## Möbel: Katalog und Engine
 
 | | Katalog | Furnisher |
 |---|---|---|
 | Doppelbett | 200 × 210, Modul 370 × 300 | gleich |
-| Schrank | Modul 280 × 150 | Freifläche 30 cm weniger tief |
-| Dusche, WC | Katalogmodul | kleinere Freifläche |
+| Schrank | Modul 280 × 150 | Bewegungsfläche 30 cm weniger tief |
+| Dusche, WC | Katalogmodul | kleinere Bewegungsfläche |
 | Prüfung | von Hand, 1 bis 3 Punkte je Raum | automatisch, 0 bis 100 |
-| Raumgewicht | nach Typ 3/2/1 | nach Fläche |
+| Raumgewicht | nach Raumtyp 3, 2 oder 1 | nach Fläche |
+
+Maße in cm. Ein Modul ist ein Möbelstück zusammen mit seiner Bewegungsfläche.
 
 ## Grenzen
 
-- Die Flächenbereiche des Katalogs prüft der Furnisher nicht.
-- Der Katalog wird zitiert, nicht mitgeliefert.
-- Auch das Raumprogramm je Typ in den Hub-Regeln (R1: Schlafzimmer = Zimmerzahl − 1) beruft sich auf den Katalog.
+- Die Flächenbereiche, die der Katalog je Wohnungstyp vorgibt, prüft der Furnisher nicht.
+- Der Katalog wird zitiert, liegt dem Tool aber nicht bei.
+- Auch die Grundrissregeln des Demonstrators berufen sich auf den Katalog. Danach hat jede Wohnung ein Wohnzimmer, alle übrigen Zimmer sind Schlafräume. Eine 3-Zimmer-Wohnung hat also zwei Schlafräume.
