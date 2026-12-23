@@ -21,7 +21,7 @@ quellen:
 
 Ein Geschoss in Wohnungen zu teilen ist ein Puzzle aus Fläche, Mix, Kernen, Stützen und Fassade. Frei geschnitten entstehen leicht tiefe, dunkle oder unmöblierbare Wohnungen. Die Mix-Engine geht deshalb nach dem Grundsatz vor: erst das Programm, dann die Geometrie. Sie rechnet Zahl und Größe der Wohnungen aus, verteilt sie auf die Geschosse und schneidet auf dem Raster nach festen Regeln der [[regeln-aufteilung|Wohnungsaufteilung]], darunter die [[fassadenregel|Fassadenregel]]. Ein neuronales Netz war geplant, die Aufgabe erwies sich dafür als zu komplex.
 
-![Quelle: Hub, Apartment Mix, "How it works"](../abbildungen/how/mix/11.png)
+![Quelle: Hub, Apartment Mix, "How it works"](../abbildungen/how/mix/11_flure.png)
 
 ## Input und Output
 
