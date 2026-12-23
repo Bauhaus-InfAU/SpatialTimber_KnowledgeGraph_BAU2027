@@ -34,7 +34,7 @@ Jeder Steigschacht kostet Fläche und Installation, und Schächte müssen auf je
 | Dusche, Wanne, Spüle, Waschmaschine | 4 / 5 m |
 
 - Abstand als Manhattan-Abstand (nur waagrecht und senkrecht), weil Leitungen an Wänden laufen.
-- Seit 08.12.2026 gilt die weiche Reichweite als Grenze. Die Küche wird bis zur gezeichneten Arbeitsplatte gemessen.
+- Die weiche Reichweite gilt als Grenze. Die Küche wird bis zur gezeichneten Arbeitsplatte gemessen.
 - Ein Schacht steht an einer Wand, auf jedem Geschoss an derselben Stelle.
 - Im Archiv: Schächte je Wohnung allein, ohne Teilen mit Nachbarn.
 

@@ -40,7 +40,7 @@ Die einzelnen Werkzeuge lösen jeweils einen Teil der Aufgabe, ein Entwurf brauc
 ## So funktioniert es
 
 1. **Floor:** Mix-Engine im Browser, bis zu 100 Gebäudeoptionen. Gewichtet 60 % möblierbar, 25 % Form, 15 % Struktur. Die beste gewinnt.
-2. **Apartments:** Grundrisse aus dem [[archiv|Archiv]] (1.762 geprüfte) einsetzen, prüfen, höchstens 12 regelkonforme je Wohnung. Gewählt wird nach Stabilität und Schächten, je 50 %. Seit 16.12.2026 bekommt jede Wohnung bis zu 3 Optionen (A in Nutzung, B und C zur Wahl).
+2. **Apartments:** Grundrisse aus dem [[archiv|Archiv]] (1.762 geprüfte) einsetzen, prüfen, höchstens 12 regelkonforme je Wohnung. Gewählt wird nach Stabilität und Schächten, je 50 %. Jede Wohnung bekommt bis zu 3 Optionen (A in Nutzung, B und C zur Wahl).
 3. **Walls:** [[gradientensuche|Gradientensuche]] entfernt Innenwände, die nicht tragen müssen. Toleranz 5 %.
 4. **Chat:** Ein Claude-Orchestrator schlägt Jobs vor, etwa neue Grundrisse per [[ki-entwurf|KI-Grundrissentwurf]]. Der Architekt bestätigt jeden Job.
 

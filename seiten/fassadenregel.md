@@ -40,7 +40,4 @@ Beim Schneiden der Wohnungen entstanden anfangs tiefe Wohnungen mit zu wenig Fas
 | 16,25 m | 6,0 % (also ~94 % mit Mängeln) | 100 % |
 
 Test: 72 Aufbauten (3 Gebäude × 6 Tiefen × 4 Mixe). "Sauber" heißt: keine Wohnung fällt durch eine geometrische Prüfung. Möbliert wurde dafür nicht.
-
-## Herkunft
-
-Eingeführt am 24.11.2026 im Composer-Projekt von Martin Bielik, mit einem KI-Coding-Agenten, zusammen mit dem Mittelflur. Abschaltbar mit FACADE_RULE = false.
+ Die Regel lässt sich im Code abschalten (FACADE_RULE = false).

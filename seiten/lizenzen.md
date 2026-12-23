@@ -30,10 +30,10 @@ Wer das Tool nachnutzen will, fragt zuerst, was erlaubt ist. Der größte Teil i
 | Hub-Code (apps, stc, ui, setup, docs) | Apache-2.0, außer stc/structure/vendor |
 | Strukturcode in stc/structure/vendor | keine Lizenzdatei, mit Zustimmung des Autors veröffentlicht |
 | Layout-Engine | GPL-3.0 (wegen UniCombine-Code), iCCDM-Encoder MIT |
-| Layout-Gewichte | Apache-2.0 (Entscheidung Projektleitung 15.12.2026) |
+| Layout-Gewichte | Apache-2.0 (Entscheidung der Projektleitung) |
 | Surrogate-Gewichte | Apache-2.0 |
 | Basismodell FLUX.1-schnell, Training-Adapter | Apache-2.0 (eigene Modellkarten) |
-| Furnisher | MIT seit 15.12.2026; gepinnte Stände mit Zustimmung der Autoren |
+| Furnisher | MIT; gepinnte Stände mit Zustimmung der Autoren |
 | Mix-Engine | keine Lizenz, mit Zustimmung der Autorin veröffentlicht |
 | Swiss-Dwellings-Teilmenge | keine Lizenz angegeben, nicht veröffentlicht |
 | Berlin-Daten | dl-de/zero-2.0; OSM ODbL |

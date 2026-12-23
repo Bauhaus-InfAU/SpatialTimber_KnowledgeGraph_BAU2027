@@ -24,4 +24,4 @@ Etwa 140 Problem-Sätze sind plausible Begründungen, die so in keiner Quelle st
 Beides stand nur im alten ersten Absatz. Bei Bedarf in einen Abschnitt übernehmen.
 
 ## 4. Namen außerhalb der Einleitung
-Im Text darunter stehen weiter Namen: apartment-mix/03, apartment-mix/08, furnisher/03, furnisher/06, structure-check/02, structure-surrogate/01, fassadenregel/01. Dazu `zustaendig:` und Quellen im Front Matter (gewollt).
+Im Text darunter stehen weiter Namen: apartment-mix/03, furnisher/03, furnisher/06, structure-check/02, structure-surrogate/01, fassadenregel/01. Dazu `zustaendig:` und Quellen im Front Matter (gewollt).

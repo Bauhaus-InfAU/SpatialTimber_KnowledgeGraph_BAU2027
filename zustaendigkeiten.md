@@ -44,11 +44,11 @@ Regel von Patrick (17.12.2026): Surrogate Patrick, Pipeline Martin, Layout Gener
 | Papers | Projekt | 3 | 3 von 3 | |
 
 
-## Iuliia (9 Themen, 39 Unterseiten)
+## Iuliia (9 Themen, 37 Unterseiten)
 
 | Thema | Gruppe | Unterseiten | Geschrieben | Bestätigt |
 |---|---|---|---|---|
-| Apartment Mix | Werkzeuge | 8 | 8 von 8 | |
+| Apartment Mix | Werkzeuge | 6 | 6 von 6 | |
 | Furnisher | Werkzeuge | 6 | 6 von 6 | |
 | Wohnungsaufteilung * | Regeln | 4 | 4 von 4 | |
 | Optionsbewertung * | Kennwerte | 5 | 5 von 5 | |
