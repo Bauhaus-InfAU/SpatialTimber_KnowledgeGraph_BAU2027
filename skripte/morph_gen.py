@@ -75,7 +75,7 @@ def _recolor(t,g):
   return re.sub(r'(rgba?\()(\d+), (\d+), (\d+)',lambda m:m.group(1)+M.get((m.group(2),m.group(3),m.group(4)),', '.join(m.group(2,3,4))),t)
 _IC={}
 def _img(m,f):
-  alt,rel=m.group(1),m.group(2); path=os.path.normpath(os.path.join(os.path.dirname(f),rel))
+  alt,rel=m.group(1),m.group(2); path=os.path.normpath(os.path.join(os.path.dirname(f),rel)).replace(os.sep,'/')
   sv=path[:-4]+'.svg'
   if '/abbildungen/how/' in path and os.path.exists(sv):
     t=open(sv).read(); w=float(re.search(r'data-w="([\d.]+)"',t).group(1)); h=float(re.search(r'data-h="([\d.]+)"',t).group(1))
